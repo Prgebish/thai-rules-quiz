@@ -1,0 +1,8570 @@
+[
+  {
+    "id": "question-001",
+    "number": 1,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 1,
+      "cardIndexOnPage": 1,
+      "xref": 94,
+      "cardImage": "qa/extracted/cards/question-001-card.png",
+      "grid": {
+        "top": 420,
+        "middle": 639,
+        "bottom": 859,
+        "midX": 621
+      }
+    },
+    "text": "Emergency lights can be used in which of the following situations?",
+    "options": [
+      {
+        "text": "When double parking on roads with oncoming traffic",
+        "image": null
+      },
+      {
+        "text": "When warning oncoming vehicles that you are about to stop the car",
+        "image": null
+      },
+      {
+        "text": "To alert vehicles behind of the dangers ahead",
+        "image": null
+      },
+      {
+        "text": "When the turn signal malfunctions",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7764,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.7764,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-002",
+    "number": 2,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 1,
+      "cardIndexOnPage": 2,
+      "xref": 95,
+      "cardImage": "qa/extracted/cards/question-002-card.png",
+      "grid": {
+        "top": 328,
+        "middle": 547,
+        "bottom": 767,
+        "midX": 608
+      }
+    },
+    "text": "How does the perception around the car change when you drive very fast?",
+    "options": [
+      {
+        "text": "Better visibility to the side",
+        "image": null
+      },
+      {
+        "text": "Visibility worsens",
+        "image": null
+      },
+      {
+        "text": "It does not affect visibility",
+        "image": null
+      },
+      {
+        "text": "Clearer vision",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8111,
+      "greenScores": [
+        0.0,
+        0.8111,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-003",
+    "number": 3,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 2,
+      "cardIndexOnPage": 1,
+      "xref": 98,
+      "cardImage": "qa/extracted/cards/question-003-card.png",
+      "grid": {
+        "top": 328,
+        "middle": 547,
+        "bottom": 766,
+        "midX": 598
+      }
+    },
+    "text": "When approaching a railway track without any barrier, which one of the following is correct?",
+    "options": [
+      {
+        "text": "Slow down the car and be prepared to stop",
+        "image": null
+      },
+      {
+        "text": "Speed up to get through quickly",
+        "image": null
+      },
+      {
+        "text": "Turn on emergency light signals",
+        "image": null
+      },
+      {
+        "text": "Blow the horn for safety",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8116,
+      "greenScores": [
+        0.8116,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-004",
+    "number": 4,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 2,
+      "cardIndexOnPage": 2,
+      "xref": 99,
+      "cardImage": "qa/extracted/cards/question-004-card.png",
+      "grid": {
+        "top": 306,
+        "middle": 505,
+        "bottom": 705,
+        "midX": 610
+      }
+    },
+    "text": "What does this sign mean?",
+    "options": [
+      {
+        "text": "Left sharp curve then bend to straight",
+        "image": null
+      },
+      {
+        "text": "Right sharp curve then bend to straight",
+        "image": null
+      },
+      {
+        "text": "Zipper Merge",
+        "image": null
+      },
+      {
+        "text": "Left curve",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": "images/question-004.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8082,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8082,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-005",
+    "number": 5,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 3,
+      "cardIndexOnPage": 1,
+      "xref": 102,
+      "cardImage": "qa/extracted/cards/question-005-card.png",
+      "grid": {
+        "top": 298,
+        "middle": 497,
+        "bottom": 697,
+        "midX": 604
+      }
+    },
+    "text": "What can happen in an accident if you drive very fast?",
+    "options": [
+      {
+        "text": "Serious injury or death",
+        "image": null
+      },
+      {
+        "text": "Facilitation of insurance claims easier",
+        "image": null
+      },
+      {
+        "text": "The airbags work more efficiently",
+        "image": null
+      },
+      {
+        "text": "Know the braking performance of the car",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8174,
+      "greenScores": [
+        0.8174,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-006",
+    "number": 6,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 3,
+      "cardIndexOnPage": 2,
+      "xref": 103,
+      "cardImage": "qa/extracted/cards/question-006-card.png",
+      "grid": {
+        "top": 300,
+        "middle": 499,
+        "bottom": 699,
+        "midX": 603
+      }
+    },
+    "text": "When a driver's licence is lost or damaged, how many days does an application request for a replacement licence take?",
+    "options": [
+      {
+        "text": "20 days",
+        "image": null
+      },
+      {
+        "text": "30 days",
+        "image": null
+      },
+      {
+        "text": "45 days",
+        "image": null
+      },
+      {
+        "text": "15 days",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8125,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8125
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-007",
+    "number": 7,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 4,
+      "cardIndexOnPage": 1,
+      "xref": 106,
+      "cardImage": "qa/extracted/cards/question-007-card.png",
+      "grid": {
+        "top": 297,
+        "middle": 496,
+        "bottom": 696,
+        "midX": 608
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Going left one way.",
+        "image": null
+      },
+      {
+        "text": "Do not go one way",
+        "image": null
+      },
+      {
+        "text": "Don't drive on the right",
+        "image": null
+      },
+      {
+        "text": "One way traffic to the right.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": "images/question-007.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8023,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8023
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-008",
+    "number": 8,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 4,
+      "cardIndexOnPage": 2,
+      "xref": 107,
+      "cardImage": "qa/extracted/cards/question-008-card.png",
+      "grid": {
+        "top": 295,
+        "middle": 494,
+        "bottom": 694,
+        "midX": 608
+      }
+    },
+    "text": "Do nausea drugs have any side effects that interfere with driving?",
+    "options": [
+      {
+        "text": "Depending on the severity of the disease",
+        "image": null
+      },
+      {
+        "text": "None",
+        "image": null
+      },
+      {
+        "text": "Yes, but not related to driving.",
+        "image": null
+      },
+      {
+        "text": "There may be dizziness, blurred vision.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7902,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7902
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-009",
+    "number": 9,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 5,
+      "cardIndexOnPage": 1,
+      "xref": 110,
+      "cardImage": "qa/extracted/cards/question-009-card.png",
+      "grid": {
+        "top": 295,
+        "middle": 494,
+        "bottom": 694,
+        "midX": 611
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Don't keep left",
+        "image": null
+      },
+      {
+        "text": "Keep right",
+        "image": null
+      },
+      {
+        "text": "Keep left",
+        "image": null
+      },
+      {
+        "text": "Don't keep right",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": "images/question-009.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8085,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8085,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-010",
+    "number": 10,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 5,
+      "cardIndexOnPage": 2,
+      "xref": 111,
+      "cardImage": "qa/extracted/cards/question-010-card.png",
+      "grid": {
+        "top": 298,
+        "middle": 497,
+        "bottom": 697,
+        "midX": 602
+      }
+    },
+    "text": "Overtaking must be done on the right hand side apart from which of the following situations, when it can done on the left?",
+    "options": [
+      {
+        "text": "When the car being overtaken is turning right or giving the turn right signals.",
+        "image": null
+      },
+      {
+        "text": "When overtaking the other car on the left when in a built up town area.",
+        "image": null
+      },
+      {
+        "text": "When overtaking another car on the left while driving on a bridge.",
+        "image": null
+      },
+      {
+        "text": "When overtaking another car on the left in a one-way lane.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7985,
+      "greenScores": [
+        0.7985,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-011",
+    "number": 11,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 6,
+      "cardIndexOnPage": 1,
+      "xref": 114,
+      "cardImage": "qa/extracted/cards/question-011-card.png",
+      "grid": {
+        "top": 296,
+        "middle": 495,
+        "bottom": 695,
+        "midX": 607
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Slow down. Increase caution. Crumbling surface.",
+        "image": null
+      },
+      {
+        "text": "Slow down Increase caution Slippery",
+        "image": null
+      },
+      {
+        "text": "Slow down. Increase caution. Falling rocks",
+        "image": null
+      },
+      {
+        "text": "Slow down and increase caution. Very rough surface.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": "images/question-011.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7919,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7919
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-012",
+    "number": 12,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 6,
+      "cardIndexOnPage": 2,
+      "xref": 115,
+      "cardImage": "qa/extracted/cards/question-012-card.png",
+      "grid": {
+        "top": 301,
+        "middle": 500,
+        "bottom": 700,
+        "midX": 602
+      }
+    },
+    "text": "When the white car in the picture shows its turn right signal, What should the red car do?",
+    "options": [
+      {
+        "text": "Use high beam warning lights",
+        "image": null
+      },
+      {
+        "text": "Use horn signals",
+        "image": null
+      },
+      {
+        "text": "Slow down",
+        "image": null
+      },
+      {
+        "text": "Accelerate",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": "images/question-012.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8204,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8204,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-013",
+    "number": 13,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 7,
+      "cardIndexOnPage": 1,
+      "xref": 118,
+      "cardImage": "qa/extracted/cards/question-013-card.png",
+      "grid": {
+        "top": 301,
+        "middle": 500,
+        "bottom": 700,
+        "midX": 606
+      }
+    },
+    "text": "Can persons with cardiac arrhythmias drive a vehicle?",
+    "options": [
+      {
+        "text": "Only private vehicles.",
+        "image": null
+      },
+      {
+        "text": "Yes, if there is no symptoms affecting the control of the vehicle.",
+        "image": null
+      },
+      {
+        "text": "Only public vehicles.",
+        "image": null
+      },
+      {
+        "text": "Should not.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7928,
+      "greenScores": [
+        0.0,
+        0.7928,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-014",
+    "number": 14,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 7,
+      "cardIndexOnPage": 2,
+      "xref": 119,
+      "cardImage": "qa/extracted/cards/question-014-card.png",
+      "grid": {
+        "top": 341,
+        "middle": 560,
+        "bottom": 774,
+        "midX": 599
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Pedestrian path",
+        "image": null
+      },
+      {
+        "text": "Motorcyle lane.",
+        "image": null
+      },
+      {
+        "text": "Bicycle path",
+        "image": null
+      },
+      {
+        "text": "Car lane",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": "images/question-014.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8158,
+      "greenScores": [
+        0.0,
+        0.8158,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-015",
+    "number": 15,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 8,
+      "cardIndexOnPage": 1,
+      "xref": 122,
+      "cardImage": "qa/extracted/cards/question-015-card.png",
+      "grid": {
+        "top": 300,
+        "middle": 499,
+        "bottom": 698,
+        "midX": 607
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Slow down. Sharp curve to the left ahead",
+        "image": null
+      },
+      {
+        "text": "Slow down. Multiple bends to the right ahead.",
+        "image": null
+      },
+      {
+        "text": "Slow down. Sharp curve to the right ahead",
+        "image": null
+      },
+      {
+        "text": "Slow down. Multiple bends first to the left ahead",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-015.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8065,
+      "greenScores": [
+        0.8065,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-016",
+    "number": 16,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 8,
+      "cardIndexOnPage": 2,
+      "xref": 123,
+      "cardImage": "qa/extracted/cards/question-016-card.png",
+      "grid": {
+        "top": 307,
+        "middle": 506,
+        "bottom": 706,
+        "midX": 606
+      }
+    },
+    "text": "Which is an incorrect way to look while driving?",
+    "options": [
+      {
+        "text": "Look at the different road conditions.",
+        "image": null
+      },
+      {
+        "text": "look for herds of animals crossing the road.",
+        "image": null
+      },
+      {
+        "text": "Look at things that are not related to driving.",
+        "image": null
+      },
+      {
+        "text": "Look at the movement of cars and people.",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8027,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8027,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-017",
+    "number": 17,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 9,
+      "cardIndexOnPage": 1,
+      "xref": 126,
+      "cardImage": "qa/extracted/cards/question-017-card.png",
+      "grid": {
+        "top": 298,
+        "middle": 497,
+        "bottom": 697,
+        "midX": 608
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Keep right",
+        "image": null
+      },
+      {
+        "text": "Don't keep left",
+        "image": null
+      },
+      {
+        "text": "Don't keep right",
+        "image": null
+      },
+      {
+        "text": "Keep left",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-017.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8161,
+      "greenScores": [
+        0.8161,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-018",
+    "number": 18,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 9,
+      "cardIndexOnPage": 2,
+      "xref": 127,
+      "cardImage": "qa/extracted/cards/question-018-card.png",
+      "grid": {
+        "top": 300,
+        "middle": 499,
+        "bottom": 699,
+        "midX": 608
+      }
+    },
+    "text": "Which of the following is not a position to keep a safe distance when driving a car?",
+    "options": [
+      {
+        "text": "Right side",
+        "image": null
+      },
+      {
+        "text": "Left side",
+        "image": null
+      },
+      {
+        "text": "Front",
+        "image": null
+      },
+      {
+        "text": "Top",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8082,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8082
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-019",
+    "number": 19,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 10,
+      "cardIndexOnPage": 1,
+      "xref": 130,
+      "cardImage": "qa/extracted/cards/question-019-card.png",
+      "grid": {
+        "top": 307,
+        "middle": 506,
+        "bottom": 706,
+        "midX": 607
+      }
+    },
+    "text": "\"Mr. A is observing the car in front of him passes the light pole. Then he begins to count. 'One thousand one, one thousand two, one thousand three' But Mr. A has passed the light pole three seconds before the end of the count.\" What does that mean?",
+    "options": [
+      {
+        "text": "Mr.A was preparing to overtake on the right",
+        "image": null
+      },
+      {
+        "text": "Mr.A kept too near distance from the car in front",
+        "image": null
+      },
+      {
+        "text": "Mr.A maintains a safe distance from the vehicle in front",
+        "image": null
+      },
+      {
+        "text": "Mr.A kept too far distance from the car in front",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8038,
+      "greenScores": [
+        0.0,
+        0.8038,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-020",
+    "number": 20,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 10,
+      "cardIndexOnPage": 2,
+      "xref": 131,
+      "cardImage": "qa/extracted/cards/question-020-card.png",
+      "grid": {
+        "top": 302,
+        "middle": 501,
+        "bottom": 701,
+        "midX": 611
+      }
+    },
+    "text": "In which of the following areas is it safe to make a U-turn?",
+    "options": [
+      {
+        "text": "More than 100 metres from the foot of the bridge.",
+        "image": null
+      },
+      {
+        "text": "In lanes where there is a 'No U- turn' sign",
+        "image": null
+      },
+      {
+        "text": "In a safety zone",
+        "image": null
+      },
+      {
+        "text": "In a bridge area",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7975,
+      "greenScores": [
+        0.7975,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-021",
+    "number": 21,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 11,
+      "cardIndexOnPage": 1,
+      "xref": 134,
+      "cardImage": "qa/extracted/cards/question-021-card.png",
+      "grid": {
+        "top": 302,
+        "middle": 501,
+        "bottom": 701,
+        "midX": 606
+      }
+    },
+    "text": "Why should you check the car mirror when you notice something dangerous ahead?",
+    "options": [
+      {
+        "text": "Because you need to speed up out from the danger",
+        "image": null
+      },
+      {
+        "text": "To check what is happening in front",
+        "image": null
+      },
+      {
+        "text": "Because you need to step hard on the brake pedal to stop the car",
+        "image": null
+      },
+      {
+        "text": "To evaluate how your actions will impact the vehicles driving behind you",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7862,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7862
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-022",
+    "number": 22,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 11,
+      "cardIndexOnPage": 2,
+      "xref": 135,
+      "cardImage": "qa/extracted/cards/question-022-card.png",
+      "grid": {
+        "top": 303,
+        "middle": 502,
+        "bottom": 702,
+        "midX": 608
+      }
+    },
+    "text": "What do worn out or expired tyres look like?",
+    "options": [
+      {
+        "text": "The tyres will be completely black.",
+        "image": null
+      },
+      {
+        "text": "Cracks along the tyres",
+        "image": null
+      },
+      {
+        "text": "The tyre will be white.",
+        "image": null
+      },
+      {
+        "text": "Water will not cover the tyres when wet.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8111,
+      "greenScores": [
+        0.0,
+        0.8111,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-023",
+    "number": 23,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 12,
+      "cardIndexOnPage": 1,
+      "xref": 138,
+      "cardImage": "qa/extracted/cards/question-023-card.png",
+      "grid": {
+        "top": 309,
+        "middle": 508,
+        "bottom": 708,
+        "midX": 609
+      }
+    },
+    "text": "What must Driver A do when s/he needs to turn right and there is an oncoming car?",
+    "options": [
+      {
+        "text": "Stop. Let the car to the right go first then turn right.",
+        "image": null
+      },
+      {
+        "text": "Do not turn.",
+        "image": null
+      },
+      {
+        "text": "Wait for the oncoming traffic to pass before you turn right.",
+        "image": null
+      },
+      {
+        "text": "Turn right away",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": "images/question-023.png",
+    "confidence": {
+      "correctAnswerDetection": 0.793,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.793,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-024",
+    "number": 24,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 12,
+      "cardIndexOnPage": 2,
+      "xref": 139,
+      "cardImage": "qa/extracted/cards/question-024-card.png",
+      "grid": {
+        "top": 336,
+        "middle": 555,
+        "bottom": 771,
+        "midX": 602
+      }
+    },
+    "text": "Which of the following is wrong?",
+    "options": [
+      {
+        "text": "Parking at a crossroads.",
+        "image": null
+      },
+      {
+        "text": "Slow down when passing critical area",
+        "image": null
+      },
+      {
+        "text": "Slow down at the roundabout",
+        "image": null
+      },
+      {
+        "text": "Slow down when people are crossing the road.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8146,
+      "greenScores": [
+        0.8146,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-025",
+    "number": 25,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 13,
+      "cardIndexOnPage": 1,
+      "xref": 142,
+      "cardImage": "qa/extracted/cards/question-025-card.png",
+      "grid": {
+        "top": 298,
+        "middle": 497,
+        "bottom": 697,
+        "midX": 606
+      }
+    },
+    "text": "What is the penalty for driving without a licence?",
+    "options": [
+      {
+        "text": "A fine not exceeding 2,000 baht",
+        "image": null
+      },
+      {
+        "text": "Imprisonment of up to 1 month or fine not exceeding 1,000 Baht or both.",
+        "image": null
+      },
+      {
+        "text": "A fine not exceeding 5,000 baht",
+        "image": null
+      },
+      {
+        "text": "Imprisonment up to 1 year",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7836,
+      "greenScores": [
+        0.0,
+        0.7836,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-026",
+    "number": 26,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 13,
+      "cardIndexOnPage": 2,
+      "xref": 143,
+      "cardImage": "qa/extracted/cards/question-026-card.png",
+      "grid": {
+        "top": 299,
+        "middle": 498,
+        "bottom": 698,
+        "midX": 601
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Motorcycles are allowed to enter the signage area.",
+        "image": null
+      },
+      {
+        "text": "All vehicles are allowed to enter the signage area.",
+        "image": null
+      },
+      {
+        "text": "No motorcycles and cars are allowed.",
+        "image": null
+      },
+      {
+        "text": "Do not park but picking up is allowed in the area where the sign is installed.",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": "images/question-026.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8121,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8121,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-027",
+    "number": 27,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 14,
+      "cardIndexOnPage": 1,
+      "xref": 146,
+      "cardImage": "qa/extracted/cards/question-027-card.png",
+      "grid": {
+        "top": 302,
+        "middle": 501,
+        "bottom": 701,
+        "midX": 603
+      }
+    },
+    "text": "What is Hazard Perception?",
+    "options": [
+      {
+        "text": "Keeping a safe distance, seeing- observing-analyzing, reacting and responding to avoid accidents",
+        "image": null
+      },
+      {
+        "text": "Keeping a safe distance, accelerating the car, reporting the accident",
+        "image": null
+      },
+      {
+        "text": "Keeping a safe distance, seeing- observing-analyzing, helping victims",
+        "image": null
+      },
+      {
+        "text": "See-observe-analyze, maintain a safe distance, motor vehicle insurance claim",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7895,
+      "greenScores": [
+        0.7895,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-028",
+    "number": 28,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 14,
+      "cardIndexOnPage": 2,
+      "xref": 147,
+      "cardImage": "qa/extracted/cards/question-028-card.png",
+      "grid": {
+        "top": 304,
+        "middle": 503,
+        "bottom": 703,
+        "midX": 613
+      }
+    },
+    "text": "In which cases is it common to look over your shoulder to the side and back?",
+    "options": [
+      {
+        "text": "Turning left",
+        "image": null
+      },
+      {
+        "text": "Overtaking on the left",
+        "image": null
+      },
+      {
+        "text": "Changing lanes",
+        "image": null
+      },
+      {
+        "text": "Turning into an alley",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8034,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8034,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-029",
+    "number": 29,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 15,
+      "cardIndexOnPage": 1,
+      "xref": 150,
+      "cardImage": "qa/extracted/cards/question-029-card.png",
+      "grid": {
+        "top": 300,
+        "middle": 499,
+        "bottom": 699,
+        "midX": 468
+      }
+    },
+    "text": "Which of the following pictures shows the incorrect way to park?",
+    "options": [
+      {
+        "text": "Option 1",
+        "image": "images/options/question-029-option-1.png"
+      },
+      {
+        "text": "Option 2",
+        "image": "images/options/question-029-option-2.png"
+      },
+      {
+        "text": "Option 3",
+        "image": "images/options/question-029-option-3.png"
+      },
+      {
+        "text": "Option 4",
+        "image": "images/options/question-029-option-4.png"
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.3989,
+      "greenScores": [
+        0.0529,
+        0.0,
+        0.0262,
+        0.3989
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-030",
+    "number": 30,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 15,
+      "cardIndexOnPage": 2,
+      "xref": 151,
+      "cardImage": "qa/extracted/cards/question-030-card.png",
+      "grid": {
+        "top": 304,
+        "middle": 503,
+        "bottom": 703,
+        "midX": 604
+      }
+    },
+    "text": "When should the oil level in the engine be checked?",
+    "options": [
+      {
+        "text": "As the engine runs",
+        "image": null
+      },
+      {
+        "text": "Right after turning off the engine.",
+        "image": null
+      },
+      {
+        "text": "While parking the car on the hill.",
+        "image": null
+      },
+      {
+        "text": "While the engine is cool.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8032,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8032
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-031",
+    "number": 31,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 16,
+      "cardIndexOnPage": 1,
+      "xref": 154,
+      "cardImage": "qa/extracted/cards/question-031-card.png",
+      "grid": {
+        "top": 307,
+        "middle": 506,
+        "bottom": 706,
+        "midX": 606
+      }
+    },
+    "text": "Which is the wrong way of using clutch?",
+    "options": [
+      {
+        "text": "While driving down the steep slope.",
+        "image": null
+      },
+      {
+        "text": "While changing the gear.",
+        "image": null
+      },
+      {
+        "text": "While starting the engine.",
+        "image": null
+      },
+      {
+        "text": "While stopping",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8092,
+      "greenScores": [
+        0.8092,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-032",
+    "number": 32,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 16,
+      "cardIndexOnPage": 2,
+      "xref": 155,
+      "cardImage": "qa/extracted/cards/question-032-card.png",
+      "grid": {
+        "top": 301,
+        "middle": 500,
+        "bottom": 700,
+        "midX": 609
+      }
+    },
+    "text": "From the following pictures, which one shows correct parking?",
+    "options": [
+      {
+        "text": "Option 1",
+        "image": "images/options/question-032-option-1.png"
+      },
+      {
+        "text": "Option 2",
+        "image": "images/options/question-032-option-2.png"
+      },
+      {
+        "text": "Option 3",
+        "image": "images/options/question-032-option-3.png"
+      },
+      {
+        "text": "Option 4",
+        "image": "images/options/question-032-option-4.png"
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.4971,
+      "greenScores": [
+        0.0042,
+        0.4971,
+        0.0119,
+        0.0048
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-033",
+    "number": 33,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 17,
+      "cardIndexOnPage": 1,
+      "xref": 158,
+      "cardImage": "qa/extracted/cards/question-033-card.png",
+      "grid": {
+        "top": 302,
+        "middle": 501,
+        "bottom": 701,
+        "midX": 602
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Slow down and be cautious. Men at work.",
+        "image": null
+      },
+      {
+        "text": "Slow down and be cautious. Operating machines",
+        "image": null
+      },
+      {
+        "text": "Keep driving slowly and be careful. Survey on the road ahead",
+        "image": null
+      },
+      {
+        "text": "Slow down and be cautious. Workers inspecting construction.",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": "images/question-033.png",
+    "confidence": {
+      "correctAnswerDetection": 0.801,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.801,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-034",
+    "number": 34,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 17,
+      "cardIndexOnPage": 2,
+      "xref": 159,
+      "cardImage": "qa/extracted/cards/question-034-card.png",
+      "grid": {
+        "top": 308,
+        "middle": 507,
+        "bottom": 707,
+        "midX": 609
+      }
+    },
+    "text": "What is the legal alcohol limit for drivers?",
+    "options": [
+      {
+        "text": "Not more than 60 mg. percent",
+        "image": null
+      },
+      {
+        "text": "Not more than 70 mg. percent",
+        "image": null
+      },
+      {
+        "text": "Not more than 80 mg. percent",
+        "image": null
+      },
+      {
+        "text": "Not more than 50 mg. percent",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8022,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8022
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-035",
+    "number": 35,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 18,
+      "cardIndexOnPage": 1,
+      "xref": 162,
+      "cardImage": "qa/extracted/cards/question-035-card.png",
+      "grid": {
+        "top": 339,
+        "middle": 558,
+        "bottom": 776,
+        "midX": 602
+      }
+    },
+    "text": "Stopping in which of the following conditions will require more distance than usual?",
+    "options": [
+      {
+        "text": "While windy",
+        "image": null
+      },
+      {
+        "text": "Night time",
+        "image": null
+      },
+      {
+        "text": "When it rains",
+        "image": null
+      },
+      {
+        "text": "Foggy",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8144,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8144,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-036",
+    "number": 36,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 18,
+      "cardIndexOnPage": 2,
+      "xref": 163,
+      "cardImage": "qa/extracted/cards/question-036-card.png",
+      "grid": {
+        "top": 308,
+        "middle": 507,
+        "bottom": 707,
+        "midX": 605
+      }
+    },
+    "text": "How should you treat an inexperienced driver?",
+    "options": [
+      {
+        "text": "Flash the lights to tell the driver that it is safe to go",
+        "image": null
+      },
+      {
+        "text": "Overtake as fast as possible",
+        "image": null
+      },
+      {
+        "text": "Be patient and be prepared as the driver may respond slowly",
+        "image": null
+      },
+      {
+        "text": "Blow the horn to alert the presence of a car",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7975,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.7975,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-037",
+    "number": 37,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 19,
+      "cardIndexOnPage": 1,
+      "xref": 166,
+      "cardImage": "qa/extracted/cards/question-037-card.png",
+      "grid": {
+        "top": 308,
+        "middle": 507,
+        "bottom": 707,
+        "midX": 605
+      }
+    },
+    "text": "Which one causes a longer braking distance?",
+    "options": [
+      {
+        "text": "Load weight reduction",
+        "image": null
+      },
+      {
+        "text": "Reaction speed of the driver to make decision",
+        "image": null
+      },
+      {
+        "text": "More weight in the vehicle",
+        "image": null
+      },
+      {
+        "text": "Brake pedal speed",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8101,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8101,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-038",
+    "number": 38,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 19,
+      "cardIndexOnPage": 2,
+      "xref": 167,
+      "cardImage": "qa/extracted/cards/question-038-card.png",
+      "grid": {
+        "top": 295,
+        "middle": 494,
+        "bottom": 694,
+        "midX": 604
+      }
+    },
+    "text": "Who is exempted from wearing a seat belt?",
+    "options": [
+      {
+        "text": "Those exempted due to medical reasons",
+        "image": null
+      },
+      {
+        "text": "Passengers in the back seat",
+        "image": null
+      },
+      {
+        "text": "Children with height under 1.50 meters",
+        "image": null
+      },
+      {
+        "text": "Children under 14 years of age",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8107,
+      "greenScores": [
+        0.8107,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-039",
+    "number": 39,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 20,
+      "cardIndexOnPage": 1,
+      "xref": 170,
+      "cardImage": "qa/extracted/cards/question-039-card.png",
+      "grid": {
+        "top": 298,
+        "middle": 497,
+        "bottom": 697,
+        "midX": 607
+      }
+    },
+    "text": "What is the correct way of driving through a built up, busy metropolitan area?",
+    "options": [
+      {
+        "text": "Drive at low speed. And be careful",
+        "image": null
+      },
+      {
+        "text": "Drive at normal speed",
+        "image": null
+      },
+      {
+        "text": "Drive at normal speed but slow down if you see any warning signs",
+        "image": null
+      },
+      {
+        "text": "Drive with high speed",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8092,
+      "greenScores": [
+        0.8092,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-040",
+    "number": 40,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 20,
+      "cardIndexOnPage": 2,
+      "xref": 171,
+      "cardImage": "qa/extracted/cards/question-040-card.png",
+      "grid": {
+        "top": 301,
+        "middle": 500,
+        "bottom": 699,
+        "midX": 606
+      }
+    },
+    "text": "What does this road marking mean?",
+    "options": [
+      {
+        "text": "Do not stop the car inside the diagonal frame. Do not stop the car, except waiting to turn right.",
+        "image": null
+      },
+      {
+        "text": "All types of automobiles can park.",
+        "image": null
+      },
+      {
+        "text": "All types of cars can make a U- turn",
+        "image": null
+      },
+      {
+        "text": "All vehicles stop",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-040.png",
+    "confidence": {
+      "correctAnswerDetection": 0.788,
+      "greenScores": [
+        0.788,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-041",
+    "number": 41,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 21,
+      "cardIndexOnPage": 1,
+      "xref": 174,
+      "cardImage": "qa/extracted/cards/question-041-card.png",
+      "grid": {
+        "top": 310,
+        "middle": 509,
+        "bottom": 709,
+        "midX": 605
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Slow down and U-turn when safe.",
+        "image": null
+      },
+      {
+        "text": "Drive slowly and U-turn for cars only.",
+        "image": null
+      },
+      {
+        "text": "Drive slowly and do not U-turn.",
+        "image": null
+      },
+      {
+        "text": "Drive slowly and turn left.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-041.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8124,
+      "greenScores": [
+        0.8124,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-042",
+    "number": 42,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 21,
+      "cardIndexOnPage": 2,
+      "xref": 175,
+      "cardImage": "qa/extracted/cards/question-042-card.png",
+      "grid": {
+        "top": 306,
+        "middle": 505,
+        "bottom": 705,
+        "midX": 603
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Carts and trolleys are forbidden.",
+        "image": null
+      },
+      {
+        "text": "No stopping or parking for all vehicles",
+        "image": null
+      },
+      {
+        "text": "Parking for bicycles.",
+        "image": null
+      },
+      {
+        "text": "Parking for motorcycles",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": "images/question-042.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8068,
+      "greenScores": [
+        0.0,
+        0.8068,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-043",
+    "number": 43,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 22,
+      "cardIndexOnPage": 1,
+      "xref": 178,
+      "cardImage": "qa/extracted/cards/question-043-card.png",
+      "grid": {
+        "top": 305,
+        "middle": 504,
+        "bottom": 704,
+        "midX": 609
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Keep driving slowly and be careful. Operating machines",
+        "image": null
+      },
+      {
+        "text": "Slow down and be cautious. Workers inspecting construction.",
+        "image": null
+      },
+      {
+        "text": "Slow down and be cautious. Men at work.",
+        "image": null
+      },
+      {
+        "text": "Slow down and be cautious. Road survey ahead.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-043.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7971,
+      "greenScores": [
+        0.7971,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-044",
+    "number": 44,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 22,
+      "cardIndexOnPage": 2,
+      "xref": 179,
+      "cardImage": "qa/extracted/cards/question-044-card.png",
+      "grid": {
+        "top": 295,
+        "middle": 494,
+        "bottom": 694,
+        "midX": 601
+      }
+    },
+    "text": "What does this sign mean?",
+    "options": [
+      {
+        "text": "The road ahead are two mains roads crossing one another.",
+        "image": null
+      },
+      {
+        "text": "Intersection ahead.",
+        "image": null
+      },
+      {
+        "text": "The road ahead is narrower.",
+        "image": null
+      },
+      {
+        "text": "The road ahead is a junction witha roundabout.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": "images/question-044.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7924,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7924
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-045",
+    "number": 45,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 23,
+      "cardIndexOnPage": 1,
+      "xref": 182,
+      "cardImage": "qa/extracted/cards/question-045-card.png",
+      "grid": {
+        "top": 332,
+        "middle": 551,
+        "bottom": 771,
+        "midX": 602
+      }
+    },
+    "text": "Which one does not cause a car tyre explosion?",
+    "options": [
+      {
+        "text": "Use old tyres",
+        "image": null
+      },
+      {
+        "text": "Use expired tyres",
+        "image": null
+      },
+      {
+        "text": "Overloading capacity",
+        "image": null
+      },
+      {
+        "text": "Regular tire inflation",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.803,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.803
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-046",
+    "number": 46,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 23,
+      "cardIndexOnPage": 2,
+      "xref": 183,
+      "cardImage": "qa/extracted/cards/question-046-card.png",
+      "grid": {
+        "top": 299,
+        "middle": 498,
+        "bottom": 698,
+        "midX": 613
+      }
+    },
+    "text": "What does this sign mean?",
+    "options": [
+      {
+        "text": "Y-shape secondary road on the left",
+        "image": null
+      },
+      {
+        "text": "The main road splits from the main road in Y-shape.",
+        "image": null
+      },
+      {
+        "text": "Secondary road splits from another secondary road from left in Y-shape",
+        "image": null
+      },
+      {
+        "text": "Secondary road on the right in Y- shape",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-046.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8011,
+      "greenScores": [
+        0.8011,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-047",
+    "number": 47,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 24,
+      "cardIndexOnPage": 1,
+      "xref": 186,
+      "cardImage": "qa/extracted/cards/question-047-card.png",
+      "grid": {
+        "top": 296,
+        "middle": 495,
+        "bottom": 695,
+        "midX": 609
+      }
+    },
+    "text": "The red car turns on the right indicator signals because there is a broken car on the left that blocks the way, what should the yellow car do?",
+    "options": [
+      {
+        "text": "Stop to allow the indicating car to go first.",
+        "image": null
+      },
+      {
+        "text": "Drive as close as possible to the end of the front car.",
+        "image": null
+      },
+      {
+        "text": "Park behind the broken car and turn on emergency light.",
+        "image": null
+      },
+      {
+        "text": "Give the long horn signal",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-047.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8038,
+      "greenScores": [
+        0.8038,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-048",
+    "number": 48,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 24,
+      "cardIndexOnPage": 2,
+      "xref": 187,
+      "cardImage": "qa/extracted/cards/question-048-card.png",
+      "grid": {
+        "top": 301,
+        "middle": 500,
+        "bottom": 700,
+        "midX": 603
+      }
+    },
+    "text": "From the picture, if you are approaching the crossing area, what should you do?",
+    "options": [
+      {
+        "text": "Drive at the same speed.",
+        "image": null
+      },
+      {
+        "text": "Slow down and prepare to stop",
+        "image": null
+      },
+      {
+        "text": "Blow the horn for people to hurry.",
+        "image": null
+      },
+      {
+        "text": "Speed up",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": "images/question-048.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8021,
+      "greenScores": [
+        0.0,
+        0.8021,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-049",
+    "number": 49,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 25,
+      "cardIndexOnPage": 1,
+      "xref": 190,
+      "cardImage": "qa/extracted/cards/question-049-card.png",
+      "grid": {
+        "top": 304,
+        "middle": 503,
+        "bottom": 701,
+        "midX": 603
+      }
+    },
+    "text": "When the car in front gives signals for turning or changing of lanes, what must the driver behind do?",
+    "options": [
+      {
+        "text": "Speed up to go first",
+        "image": null
+      },
+      {
+        "text": "Park the car",
+        "image": null
+      },
+      {
+        "text": "Slow down and give way to him.",
+        "image": null
+      },
+      {
+        "text": "Stop the car",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": "images/question-049.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8113,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8113,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-050",
+    "number": 50,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 25,
+      "cardIndexOnPage": 2,
+      "xref": 191,
+      "cardImage": "qa/extracted/cards/question-050-card.png",
+      "grid": {
+        "top": 302,
+        "middle": 501,
+        "bottom": 699,
+        "midX": 608
+      }
+    },
+    "text": "From the picture, which car has the right to go first?",
+    "options": [
+      {
+        "text": "The car A because it is on the secondary road.",
+        "image": null
+      },
+      {
+        "text": "The car B because it is in the main road.",
+        "image": null
+      },
+      {
+        "text": "The car B is in the secondary road.",
+        "image": null
+      },
+      {
+        "text": "The car A because it is in the main road.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": "images/question-050.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8038,
+      "greenScores": [
+        0.0,
+        0.8038,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-051",
+    "number": 51,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 26,
+      "cardIndexOnPage": 1,
+      "xref": 194,
+      "cardImage": "qa/extracted/cards/question-051-card.png",
+      "grid": {
+        "top": 301,
+        "middle": 500,
+        "bottom": 700,
+        "midX": 608
+      }
+    },
+    "text": "When driving through a \"Falling rocks\" warning sign, what should you do?",
+    "options": [
+      {
+        "text": "Slow down with more caution.",
+        "image": null
+      },
+      {
+        "text": "Speed up to get through quickly",
+        "image": null
+      },
+      {
+        "text": "Avoid and use other routes.",
+        "image": null
+      },
+      {
+        "text": "Do not do anything because the chance is rare.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-051.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8095,
+      "greenScores": [
+        0.8095,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-052",
+    "number": 52,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 26,
+      "cardIndexOnPage": 2,
+      "xref": 195,
+      "cardImage": "qa/extracted/cards/question-052-card.png",
+      "grid": {
+        "top": 301,
+        "middle": 500,
+        "bottom": 700,
+        "midX": 607
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Drivers on the main road prepare to join a frontage road, beware of traffic on frontage road.",
+        "image": null
+      },
+      {
+        "text": "The drivers on the main road prepare to enter the curvy road starts from right.",
+        "image": null
+      },
+      {
+        "text": "The driver on the main road prepares to leave curvy road starting from left.",
+        "image": null
+      },
+      {
+        "text": "Drivers on the main road prepare for the multiple bends first to the left",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-052.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7875,
+      "greenScores": [
+        0.7875,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-053",
+    "number": 53,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 27,
+      "cardIndexOnPage": 1,
+      "xref": 198,
+      "cardImage": "qa/extracted/cards/question-053-card.png",
+      "grid": {
+        "top": 306,
+        "middle": 505,
+        "bottom": 705,
+        "midX": 599
+      }
+    },
+    "text": "When driving behind a truck, as you approach an intersection the truck driver gives a left turn signal, how should you drive?",
+    "options": [
+      {
+        "text": "Do not overtake the truck until the truck begins to make the turn",
+        "image": null
+      },
+      {
+        "text": "Do not overtake the truck at the intersection",
+        "image": null
+      },
+      {
+        "text": "Overtake the truck only in the case of no oncoming vehicles",
+        "image": null
+      },
+      {
+        "text": "Overtake the truck if there is enough space",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8054,
+      "greenScores": [
+        0.0,
+        0.8054,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-054",
+    "number": 54,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 27,
+      "cardIndexOnPage": 2,
+      "xref": 199,
+      "cardImage": "qa/extracted/cards/question-054-card.png",
+      "grid": {
+        "top": 306,
+        "middle": 505,
+        "bottom": 705,
+        "midX": 609
+      }
+    },
+    "text": "What should a driver do when notice a crosswalk ahead?",
+    "options": [
+      {
+        "text": "Sound the horn to give warning",
+        "image": null
+      },
+      {
+        "text": "Roll down the window",
+        "image": null
+      },
+      {
+        "text": "Turn on the lights",
+        "image": null
+      },
+      {
+        "text": "Drive at a low speed",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8051,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8051
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-055",
+    "number": 55,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 28,
+      "cardIndexOnPage": 1,
+      "xref": 202,
+      "cardImage": "qa/extracted/cards/question-055-card.png",
+      "grid": {
+        "top": 304,
+        "middle": 503,
+        "bottom": 703,
+        "midX": 608
+      }
+    },
+    "text": "What is the function of a car battery?",
+    "options": [
+      {
+        "text": "Generate electricity in cars",
+        "image": null
+      },
+      {
+        "text": "Power cut",
+        "image": null
+      },
+      {
+        "text": "Turn off the engine.",
+        "image": null
+      },
+      {
+        "text": "Distribute and collect electricity",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8041,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8041
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-056",
+    "number": 56,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 28,
+      "cardIndexOnPage": 2,
+      "xref": 203,
+      "cardImage": "qa/extracted/cards/question-056-card.png",
+      "grid": {
+        "top": 300,
+        "middle": 499,
+        "bottom": 699,
+        "midX": 602
+      }
+    },
+    "text": "What is the result of changing to the reverse gear while the car is not completely stopped?",
+    "options": [
+      {
+        "text": "More oil will be consumed",
+        "image": null
+      },
+      {
+        "text": "This will cause the gears to wear faster than usual",
+        "image": null
+      },
+      {
+        "text": "No effect on any part of the car.",
+        "image": null
+      },
+      {
+        "text": "The gear oil will run out.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.797,
+      "greenScores": [
+        0.0,
+        0.797,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-057",
+    "number": 57,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 29,
+      "cardIndexOnPage": 1,
+      "xref": 206,
+      "cardImage": "qa/extracted/cards/question-057-card.png",
+      "grid": {
+        "top": 336,
+        "middle": 555,
+        "bottom": 775,
+        "midX": 602
+      }
+    },
+    "text": "When should the tyres be checked?",
+    "options": [
+      {
+        "text": "While carrying heavy loads",
+        "image": null
+      },
+      {
+        "text": "While running for about 2 hours.",
+        "image": null
+      },
+      {
+        "text": "When the tyres are still cool.",
+        "image": null
+      },
+      {
+        "text": "Check it whenever they need it",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8085,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8085,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-058",
+    "number": 58,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 29,
+      "cardIndexOnPage": 2,
+      "xref": 207,
+      "cardImage": "qa/extracted/cards/question-058-card.png",
+      "grid": {
+        "top": 307,
+        "middle": 506,
+        "bottom": 706,
+        "midX": 607
+      }
+    },
+    "text": "Which area can overtake?",
+    "options": [
+      {
+        "text": "Shoulder lane",
+        "image": null
+      },
+      {
+        "text": "Bridge",
+        "image": null
+      },
+      {
+        "text": "Intersection",
+        "image": null
+      },
+      {
+        "text": "A four-lane road",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8091,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8091
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-059",
+    "number": 59,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 30,
+      "cardIndexOnPage": 1,
+      "xref": 210,
+      "cardImage": "qa/extracted/cards/question-059-card.png",
+      "grid": {
+        "top": 306,
+        "middle": 505,
+        "bottom": 704,
+        "midX": 603
+      }
+    },
+    "text": "When is it not necessary to turn on the indicator signals?",
+    "options": [
+      {
+        "text": "For a mandatory turn",
+        "image": null
+      },
+      {
+        "text": "When making a U-turn",
+        "image": null
+      },
+      {
+        "text": "When turning left into the alley.",
+        "image": null
+      },
+      {
+        "text": "When turning left from the alley.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8194,
+      "greenScores": [
+        0.8194,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-060",
+    "number": 60,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 30,
+      "cardIndexOnPage": 2,
+      "xref": 211,
+      "cardImage": "qa/extracted/cards/question-060-card.png",
+      "grid": {
+        "top": 296,
+        "middle": 495,
+        "bottom": 695,
+        "midX": 603
+      }
+    },
+    "text": "When there is smoke in the engine while driving, what should the driver do?",
+    "options": [
+      {
+        "text": "Park and leave the car immediately.",
+        "image": null
+      },
+      {
+        "text": "Keep calm and drive slowly to park at roadside.",
+        "image": null
+      },
+      {
+        "text": "Notify highway rescue.",
+        "image": null
+      },
+      {
+        "text": "Drive down the river by the roadside",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8025,
+      "greenScores": [
+        0.0,
+        0.8025,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-061",
+    "number": 61,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 31,
+      "cardIndexOnPage": 1,
+      "xref": 214,
+      "cardImage": "qa/extracted/cards/question-061-card.png",
+      "grid": {
+        "top": 304,
+        "middle": 503,
+        "bottom": 703,
+        "midX": 602
+      }
+    },
+    "text": "If the windshield cracks whilst you are driving, what should you do?",
+    "options": [
+      {
+        "text": "Keep calm, turn on emergency lights and stop the car immediately.",
+        "image": null
+      },
+      {
+        "text": "Turn on emergency lights and continue driving.",
+        "image": null
+      },
+      {
+        "text": "Keep calm, slow down, park the car at roadside, turn on the emergency lights",
+        "image": null
+      },
+      {
+        "text": "Be calm and aware and park the car along the road.",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7956,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.7956,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-062",
+    "number": 62,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 31,
+      "cardIndexOnPage": 2,
+      "xref": 215,
+      "cardImage": "qa/extracted/cards/question-062-card.png",
+      "grid": {
+        "top": 297,
+        "middle": 496,
+        "bottom": 696,
+        "midX": 607
+      }
+    },
+    "text": "What should you do if you spot pedestrians crossing the road in front of you?",
+    "options": [
+      {
+        "text": "Try to drive through fast",
+        "image": null
+      },
+      {
+        "text": "Stop the car quickly to let people cross the road.",
+        "image": null
+      },
+      {
+        "text": "Blow the horn loudly and move quickly.",
+        "image": null
+      },
+      {
+        "text": "Slow down and stop the car safely to allow the pedestrian crossing the road.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7912,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7912
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-063",
+    "number": 63,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 32,
+      "cardIndexOnPage": 1,
+      "xref": 218,
+      "cardImage": "qa/extracted/cards/question-063-card.png",
+      "grid": {
+        "top": 307,
+        "middle": 506,
+        "bottom": 706,
+        "midX": 607
+      }
+    },
+    "text": "Which one does not cause a car tyre explosion?",
+    "options": [
+      {
+        "text": "Regular tire inflation",
+        "image": null
+      },
+      {
+        "text": "Use old tyres",
+        "image": null
+      },
+      {
+        "text": "Use expired tyres",
+        "image": null
+      },
+      {
+        "text": "Overloading capacity",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8133,
+      "greenScores": [
+        0.8133,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-064",
+    "number": 64,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 32,
+      "cardIndexOnPage": 2,
+      "xref": 219,
+      "cardImage": "qa/extracted/cards/question-064-card.png",
+      "grid": {
+        "top": 305,
+        "middle": 504,
+        "bottom": 704,
+        "midX": 603
+      }
+    },
+    "text": "Can people who are deaf and mute drive?",
+    "options": [
+      {
+        "text": "Should not.",
+        "image": null
+      },
+      {
+        "text": "Only public vehicles",
+        "image": null
+      },
+      {
+        "text": "Only private vehicles.",
+        "image": null
+      },
+      {
+        "text": "Yes.",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.815,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.815,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-065",
+    "number": 65,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 33,
+      "cardIndexOnPage": 1,
+      "xref": 222,
+      "cardImage": "qa/extracted/cards/question-065-card.png",
+      "grid": {
+        "top": 299,
+        "middle": 498,
+        "bottom": 698,
+        "midX": 611
+      }
+    },
+    "text": "Up to what level should you add distilled water when refilling your car battery?",
+    "options": [
+      {
+        "text": "Fill up to a slightly higher from the specified level.",
+        "image": null
+      },
+      {
+        "text": "Add a little bit lower the limit.",
+        "image": null
+      },
+      {
+        "text": "In the range of criteria",
+        "image": null
+      },
+      {
+        "text": "Fill up to overflow and close the lid.",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8043,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8043,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-066",
+    "number": 66,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 33,
+      "cardIndexOnPage": 2,
+      "xref": 223,
+      "cardImage": "qa/extracted/cards/question-066-card.png",
+      "grid": {
+        "top": 304,
+        "middle": 503,
+        "bottom": 703,
+        "midX": 609
+      }
+    },
+    "text": "When driving in crowded traffic areas with wet roads, water droplets could disable clear visibility, what lights should you use?",
+    "options": [
+      {
+        "text": "Use low beam lights",
+        "image": null
+      },
+      {
+        "text": "Use emergency lights",
+        "image": null
+      },
+      {
+        "text": "Use high beam lights",
+        "image": null
+      },
+      {
+        "text": "Use only sidelights",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8115,
+      "greenScores": [
+        0.8115,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-067",
+    "number": 67,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 34,
+      "cardIndexOnPage": 1,
+      "xref": 226,
+      "cardImage": "qa/extracted/cards/question-067-card.png",
+      "grid": {
+        "top": 334,
+        "middle": 553,
+        "bottom": 773,
+        "midX": 608
+      }
+    },
+    "text": "Which is the correct way to drive around a bend in the road?",
+    "options": [
+      {
+        "text": "Speed up before the curve. Slow down while out of the curve.",
+        "image": null
+      },
+      {
+        "text": "Slow down before curve. Slow down while leaving the curve.",
+        "image": null
+      },
+      {
+        "text": "Speed??up before the curve. Speed??up when coming out of the curve.",
+        "image": null
+      },
+      {
+        "text": "Reduce speed before curve, speed up when??out of curve",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7892,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7892
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-068",
+    "number": 68,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 34,
+      "cardIndexOnPage": 2,
+      "xref": 227,
+      "cardImage": "qa/extracted/cards/question-068-card.png",
+      "grid": {
+        "top": 304,
+        "middle": 503,
+        "bottom": 703,
+        "midX": 601
+      }
+    },
+    "text": "You can still drive even if you suffer from one of the following illnesses. Choose ONE.",
+    "options": [
+      {
+        "text": "Diabetes (injection)",
+        "image": null
+      },
+      {
+        "text": "Ischemic heart disease",
+        "image": null
+      },
+      {
+        "text": "Gingivitis",
+        "image": null
+      },
+      {
+        "text": "Apoplexy",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8217,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8217,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-069",
+    "number": 69,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 35,
+      "cardIndexOnPage": 1,
+      "xref": 230,
+      "cardImage": "qa/extracted/cards/question-069-card.png",
+      "grid": {
+        "top": 305,
+        "middle": 504,
+        "bottom": 701,
+        "midX": 608
+      }
+    },
+    "text": "If the heavy rain causes bad visibilty, what should the drivers do?",
+    "options": [
+      {
+        "text": "Accelerate through rainy areas.",
+        "image": null
+      },
+      {
+        "text": "Turn on headlights and speed up through the area with heavy rain.",
+        "image": null
+      },
+      {
+        "text": "Park the car immediately.",
+        "image": null
+      },
+      {
+        "text": "Park at the safe area. Turn on the headlights and the emergency lights.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7895,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7895
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-070",
+    "number": 70,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 35,
+      "cardIndexOnPage": 2,
+      "xref": 231,
+      "cardImage": "qa/extracted/cards/question-070-card.png",
+      "grid": {
+        "top": 304,
+        "middle": 503,
+        "bottom": 703,
+        "midX": 608
+      }
+    },
+    "text": "How does the perception around the car change when you drive very fast?",
+    "options": [
+      {
+        "text": "Clearer vision",
+        "image": null
+      },
+      {
+        "text": "It does not affect visibility",
+        "image": null
+      },
+      {
+        "text": "Better visibility to the side",
+        "image": null
+      },
+      {
+        "text": "Visibility worsens",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.799,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.799
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-071",
+    "number": 71,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 36,
+      "cardIndexOnPage": 1,
+      "xref": 234,
+      "cardImage": "qa/extracted/cards/question-071-card.png",
+      "grid": {
+        "top": 300,
+        "middle": 499,
+        "bottom": 699,
+        "midX": 602
+      }
+    },
+    "text": "From what distance is overtaking forbidden when there is fog, dust, rain or smoke affecting visibility?",
+    "options": [
+      {
+        "text": "80 metres",
+        "image": null
+      },
+      {
+        "text": "70 metres",
+        "image": null
+      },
+      {
+        "text": "60 metres",
+        "image": null
+      },
+      {
+        "text": "90 metres",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8206,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8206,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-072",
+    "number": 72,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 36,
+      "cardIndexOnPage": 2,
+      "xref": 235,
+      "cardImage": "qa/extracted/cards/question-072-card.png",
+      "grid": {
+        "top": 298,
+        "middle": 497,
+        "bottom": 697,
+        "midX": 603
+      }
+    },
+    "text": "As you are driving on a wet road if you want to stop the car due to emergency issues what should you do?",
+    "options": [
+      {
+        "text": "Hold the steering wheel firmly with both hands",
+        "image": null
+      },
+      {
+        "text": "Use reverse gear",
+        "image": null
+      },
+      {
+        "text": "Use hand signals",
+        "image": null
+      },
+      {
+        "text": "Use brakes as well as hand brakes",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8086,
+      "greenScores": [
+        0.8086,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-073",
+    "number": 73,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 37,
+      "cardIndexOnPage": 1,
+      "xref": 238,
+      "cardImage": "qa/extracted/cards/question-073-card.png",
+      "grid": {
+        "top": 300,
+        "middle": 499,
+        "bottom": 699,
+        "midX": 614
+      }
+    },
+    "text": "What must be done when the driver reaches the railway and the train is passing?",
+    "options": [
+      {
+        "text": "Stop and wait for the light signals and turn on emergency lights.",
+        "image": null
+      },
+      {
+        "text": "Give horn warning signals and drive through.",
+        "image": null
+      },
+      {
+        "text": "Drive quickly",
+        "image": null
+      },
+      {
+        "text": "Stop the car at least 5 metres away from the railway.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7923,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7923
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-074",
+    "number": 74,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 37,
+      "cardIndexOnPage": 2,
+      "xref": 239,
+      "cardImage": "qa/extracted/cards/question-074-card.png",
+      "grid": {
+        "top": 299,
+        "middle": 498,
+        "bottom": 698,
+        "midX": 602
+      }
+    },
+    "text": "What should the driver do if car breaks down?",
+    "options": [
+      {
+        "text": "Pull over to the side of the road and turn on emergency lights",
+        "image": null
+      },
+      {
+        "text": "Park in the middle of the road and call for help",
+        "image": null
+      },
+      {
+        "text": "Park in the middle of the street and hitch a ride",
+        "image": null
+      },
+      {
+        "text": "Park in the middle of the road and turn on the emergency lights",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8055,
+      "greenScores": [
+        0.8055,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-075",
+    "number": 75,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 38,
+      "cardIndexOnPage": 1,
+      "xref": 242,
+      "cardImage": "qa/extracted/cards/question-075-card.png",
+      "grid": {
+        "top": 294,
+        "middle": 493,
+        "bottom": 693,
+        "midX": 605
+      }
+    },
+    "text": "Which of the following is the wrong way to check and maintain car equipment?",
+    "options": [
+      {
+        "text": "Always fill the oil above the top level",
+        "image": null
+      },
+      {
+        "text": "Fill the reserve tank with ground water",
+        "image": null
+      },
+      {
+        "text": "Use distilled water to fill the battery.",
+        "image": null
+      },
+      {
+        "text": "Always check the fixing of the battery components to ensure that they working.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.804,
+      "greenScores": [
+        0.0,
+        0.804,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-076",
+    "number": 76,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 38,
+      "cardIndexOnPage": 2,
+      "xref": 243,
+      "cardImage": "qa/extracted/cards/question-076-card.png",
+      "grid": {
+        "top": 293,
+        "middle": 492,
+        "bottom": 692,
+        "midX": 611
+      }
+    },
+    "text": "What is the purpose of looking over the shoulder to the side and behind?",
+    "options": [
+      {
+        "text": "Check for blind spots",
+        "image": null
+      },
+      {
+        "text": "Check the left side mirror",
+        "image": null
+      },
+      {
+        "text": "Check the tire",
+        "image": null
+      },
+      {
+        "text": "Check the right-side mirror",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8082,
+      "greenScores": [
+        0.8082,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-077",
+    "number": 77,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 39,
+      "cardIndexOnPage": 1,
+      "xref": 246,
+      "cardImage": "qa/extracted/cards/question-077-card.png",
+      "grid": {
+        "top": 301,
+        "middle": 500,
+        "bottom": 698,
+        "midX": 602
+      }
+    },
+    "text": "How old does a motorcycle have to be before it has to be checked prior to the annual tax payment?",
+    "options": [
+      {
+        "text": "1 year (One years)",
+        "image": null
+      },
+      {
+        "text": "3 years (Three years)",
+        "image": null
+      },
+      {
+        "text": "5 years (Five years)",
+        "image": null
+      },
+      {
+        "text": "2 years (Two years)",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8175,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8175,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-078",
+    "number": 78,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 39,
+      "cardIndexOnPage": 2,
+      "xref": 247,
+      "cardImage": "qa/extracted/cards/question-078-card.png",
+      "grid": {
+        "top": 303,
+        "middle": 502,
+        "bottom": 701,
+        "midX": 605
+      }
+    },
+    "text": "What type of vehicle should driver not parallel drive for safety reasons?",
+    "options": [
+      {
+        "text": "Truck",
+        "image": null
+      },
+      {
+        "text": "Tricycle",
+        "image": null
+      },
+      {
+        "text": "Pickup truck",
+        "image": null
+      },
+      {
+        "text": "Motorcycle",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8225,
+      "greenScores": [
+        0.8225,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-079",
+    "number": 79,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 40,
+      "cardIndexOnPage": 1,
+      "xref": 250,
+      "cardImage": "qa/extracted/cards/question-079-card.png",
+      "grid": {
+        "top": 339,
+        "middle": 558,
+        "bottom": 777,
+        "midX": 605
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Stop the car",
+        "image": null
+      },
+      {
+        "text": "Horn is allowed.",
+        "image": null
+      },
+      {
+        "text": "Do not use the horn.",
+        "image": null
+      },
+      {
+        "text": "Don't park the car",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": "images/question-079.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8085,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8085,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-080",
+    "number": 80,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 40,
+      "cardIndexOnPage": 2,
+      "xref": 251,
+      "cardImage": "qa/extracted/cards/question-080-card.png",
+      "grid": {
+        "top": 333,
+        "middle": 552,
+        "bottom": 772,
+        "midX": 599
+      }
+    },
+    "text": "What is the most common cause of rear-end collisions?",
+    "options": [
+      {
+        "text": "Driving too close to the vehicle in front",
+        "image": null
+      },
+      {
+        "text": "A dog running in front of the car",
+        "image": null
+      },
+      {
+        "text": "Parking on the side of the road",
+        "image": null
+      },
+      {
+        "text": "Failure of the vehicle to slow down in time at the intersection",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8124,
+      "greenScores": [
+        0.8124,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-081",
+    "number": 81,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 41,
+      "cardIndexOnPage": 1,
+      "xref": 254,
+      "cardImage": "qa/extracted/cards/question-081-card.png",
+      "grid": {
+        "top": 342,
+        "middle": 561,
+        "bottom": 777,
+        "midX": 606
+      }
+    },
+    "text": "From what distance is overtaking forbidden when there is fog, dust, rain or smoke affecting visibility?",
+    "options": [
+      {
+        "text": "60 metres",
+        "image": null
+      },
+      {
+        "text": "80 metres",
+        "image": null
+      },
+      {
+        "text": "70 metres",
+        "image": null
+      },
+      {
+        "text": "90 metres",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8144,
+      "greenScores": [
+        0.8144,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-082",
+    "number": 82,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 41,
+      "cardIndexOnPage": 2,
+      "xref": 255,
+      "cardImage": "qa/extracted/cards/question-082-card.png",
+      "grid": {
+        "top": 344,
+        "middle": 563,
+        "bottom": 783,
+        "midX": 611
+      }
+    },
+    "text": "What does this sign mean?",
+    "options": [
+      {
+        "text": "Flyover for pedestrian",
+        "image": null
+      },
+      {
+        "text": "Do not overtake",
+        "image": null
+      },
+      {
+        "text": "No U-turn.",
+        "image": null
+      },
+      {
+        "text": "Start of expressway (Motorway)",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": "images/question-082.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7949,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7949
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-083",
+    "number": 83,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 42,
+      "cardIndexOnPage": 1,
+      "xref": 258,
+      "cardImage": "qa/extracted/cards/question-083-card.png",
+      "grid": {
+        "top": 340,
+        "middle": 559,
+        "bottom": 779,
+        "midX": 601
+      }
+    },
+    "text": "Which of the following is NOT recommended when navigating a roundabout?",
+    "options": [
+      {
+        "text": "Strictly follow traffic rules.",
+        "image": null
+      },
+      {
+        "text": "Overtaking in and out of lanes",
+        "image": null
+      },
+      {
+        "text": "Allowing the cars on the roundabout to pass first.",
+        "image": null
+      },
+      {
+        "text": "Always turn on indicator signals before leaving the roundabout.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8061,
+      "greenScores": [
+        0.0,
+        0.8061,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-084",
+    "number": 84,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 42,
+      "cardIndexOnPage": 2,
+      "xref": 259,
+      "cardImage": "qa/extracted/cards/question-084-card.png",
+      "grid": {
+        "top": 334,
+        "middle": 553,
+        "bottom": 773,
+        "midX": 597
+      }
+    },
+    "text": "What should you do if you are driving behind a truck signalling a left turn but moves instead to the right?",
+    "options": [
+      {
+        "text": "Drive closer to prepare to overtake",
+        "image": null
+      },
+      {
+        "text": "Prepare to overtake when the truck begins to slow down.",
+        "image": null
+      },
+      {
+        "text": "Understand that the driver of the truck may turn and use the incorrect indicator light.",
+        "image": null
+      },
+      {
+        "text": "Keep the distance and wait for the truck to move in the exact direction.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7907,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7907
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-085",
+    "number": 85,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 43,
+      "cardIndexOnPage": 1,
+      "xref": 262,
+      "cardImage": "qa/extracted/cards/question-085-card.png",
+      "grid": {
+        "top": 333,
+        "middle": 552,
+        "bottom": 767,
+        "midX": 604
+      }
+    },
+    "text": "From the picture, what does the lane divider marks mean?",
+    "options": [
+      {
+        "text": "U-turn is allowed.",
+        "image": null
+      },
+      {
+        "text": "Do not overtake into the right lane.",
+        "image": null
+      },
+      {
+        "text": "Park the car.",
+        "image": null
+      },
+      {
+        "text": "The driver can turn right.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": "images/question-085.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8094,
+      "greenScores": [
+        0.0,
+        0.8094,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-086",
+    "number": 86,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 43,
+      "cardIndexOnPage": 2,
+      "xref": 263,
+      "cardImage": "qa/extracted/cards/question-086-card.png",
+      "grid": {
+        "top": 336,
+        "middle": 555,
+        "bottom": 770,
+        "midX": 605
+      }
+    },
+    "text": "Which of the following causes a loss in concentration when driving?",
+    "options": [
+      {
+        "text": "Washing your face before driving.",
+        "image": null
+      },
+      {
+        "text": "Speculating road circumstances ahead",
+        "image": null
+      },
+      {
+        "text": "Looking as far as possible at the road ahead.",
+        "image": null
+      },
+      {
+        "text": "Phone while driving",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8098,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8098
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-087",
+    "number": 87,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 44,
+      "cardIndexOnPage": 1,
+      "xref": 266,
+      "cardImage": "qa/extracted/cards/question-087-card.png",
+      "grid": {
+        "top": 333,
+        "middle": 552,
+        "bottom": 772,
+        "midX": 602
+      }
+    },
+    "text": "What does this sign mean?",
+    "options": [
+      {
+        "text": "Narrow road, both sides",
+        "image": null
+      },
+      {
+        "text": "Right narrow lane",
+        "image": null
+      },
+      {
+        "text": "The road widened on both sides",
+        "image": null
+      },
+      {
+        "text": "Left narrow lane",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": "images/question-087.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8149,
+      "greenScores": [
+        0.0,
+        0.8149,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-088",
+    "number": 88,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 44,
+      "cardIndexOnPage": 2,
+      "xref": 267,
+      "cardImage": "qa/extracted/cards/question-088-card.png",
+      "grid": {
+        "top": 335,
+        "middle": 554,
+        "bottom": 774,
+        "midX": 604
+      }
+    },
+    "text": "What must be done when transporting materials?",
+    "options": [
+      {
+        "text": "Transport materials over the front of the vehicle not more than 2.50 metres.",
+        "image": null
+      },
+      {
+        "text": "Transport materials over the back of the vehicle not more than 2.50 metres.",
+        "image": null
+      },
+      {
+        "text": "The load can be 1 metre wider that the width of the vehicle each side",
+        "image": null
+      },
+      {
+        "text": "High load with the height over 5 metres",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7934,
+      "greenScores": [
+        0.0,
+        0.7934,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-089",
+    "number": 89,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 45,
+      "cardIndexOnPage": 1,
+      "xref": 270,
+      "cardImage": "qa/extracted/cards/question-089-card.png",
+      "grid": {
+        "top": 333,
+        "middle": 552,
+        "bottom": 767,
+        "midX": 602
+      }
+    },
+    "text": "Should patients with coronary artery disease be driving a vehicle?",
+    "options": [
+      {
+        "text": "Only private vehicles.",
+        "image": null
+      },
+      {
+        "text": "Yes for all cases",
+        "image": null
+      },
+      {
+        "text": "Should avoid.",
+        "image": null
+      },
+      {
+        "text": "Only public vehicles",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.814,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.814,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-090",
+    "number": 90,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 45,
+      "cardIndexOnPage": 2,
+      "xref": 271,
+      "cardImage": "qa/extracted/cards/question-090-card.png",
+      "grid": {
+        "top": 332,
+        "middle": 551,
+        "bottom": 771,
+        "midX": 602
+      }
+    },
+    "text": "What gear should be used to drive up or down the slope?",
+    "options": [
+      {
+        "text": "Low gear",
+        "image": null
+      },
+      {
+        "text": "Neutral gear",
+        "image": null
+      },
+      {
+        "text": "High gear",
+        "image": null
+      },
+      {
+        "text": "Any gear",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8205,
+      "greenScores": [
+        0.8205,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-091",
+    "number": 91,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 46,
+      "cardIndexOnPage": 1,
+      "xref": 274,
+      "cardImage": "qa/extracted/cards/question-091-card.png",
+      "grid": {
+        "top": 335,
+        "middle": 554,
+        "bottom": 771,
+        "midX": 611
+      }
+    },
+    "text": "If the wrong type of fuel is used, what should you do?",
+    "options": [
+      {
+        "text": "Fill with a cheaper kind to dilute.",
+        "image": null
+      },
+      {
+        "text": "Replace immediately.",
+        "image": null
+      },
+      {
+        "text": "Drive until it affects the engine, then take it out.",
+        "image": null
+      },
+      {
+        "text": "Drive to the fuel station and fill with the right type.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8129,
+      "greenScores": [
+        0.0,
+        0.8129,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-092",
+    "number": 92,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 46,
+      "cardIndexOnPage": 2,
+      "xref": 275,
+      "cardImage": "qa/extracted/cards/question-092-card.png",
+      "grid": {
+        "top": 335,
+        "middle": 554,
+        "bottom": 774,
+        "midX": 602
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Slow down and be cautious. The road ahead is wider than 2.50 metres. Allowed to pass.",
+        "image": null
+      },
+      {
+        "text": "Slow down and be cautious. The road ahead height less than 2.50 metres.",
+        "image": null
+      },
+      {
+        "text": "Slow down and be cautious. The road ahead allows heights over 2.50 metres.",
+        "image": null
+      },
+      {
+        "text": "Slow down and increase caution. Vehicles not over 2.50 metres are allowed.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": "images/question-092.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7862,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7862
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-093",
+    "number": 93,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 47,
+      "cardIndexOnPage": 1,
+      "xref": 278,
+      "cardImage": "qa/extracted/cards/question-093-card.png",
+      "grid": {
+        "top": 330,
+        "middle": 549,
+        "bottom": 769,
+        "midX": 612
+      }
+    },
+    "text": "How far should the driver keep the distance between vehicles parked on the roadside?",
+    "options": [
+      {
+        "text": "less than 1 meter",
+        "image": null
+      },
+      {
+        "text": "less than 0.5 m",
+        "image": null
+      },
+      {
+        "text": "More than 1 meter",
+        "image": null
+      },
+      {
+        "text": "More than 0.5 meter",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7995,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.7995,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-094",
+    "number": 94,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 47,
+      "cardIndexOnPage": 2,
+      "xref": 279,
+      "cardImage": "qa/extracted/cards/question-094-card.png",
+      "grid": {
+        "top": 332,
+        "middle": 551,
+        "bottom": 768,
+        "midX": 597
+      }
+    },
+    "text": "When you see traffic lights change from green to yellow while you are driving through a junction where traffic is not crowded, what should you do?",
+    "options": [
+      {
+        "text": "Continue driving at constant speed.",
+        "image": null
+      },
+      {
+        "text": "Slow down and drive away.",
+        "image": null
+      },
+      {
+        "text": "Slow down and stop",
+        "image": null
+      },
+      {
+        "text": "Continue driving at higher speeds.",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8183,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8183,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-095",
+    "number": 95,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 48,
+      "cardIndexOnPage": 1,
+      "xref": 282,
+      "cardImage": "qa/extracted/cards/question-095-card.png",
+      "grid": {
+        "top": 330,
+        "middle": 549,
+        "bottom": 767,
+        "midX": 600
+      }
+    },
+    "text": "What does this road mark mean?",
+    "options": [
+      {
+        "text": "Do not pass solid lines or straddling the solid line but dashed lines may overtake when it is safe.",
+        "image": null
+      },
+      {
+        "text": "Driving one way left.",
+        "image": null
+      },
+      {
+        "text": "Do not turn left or turn right",
+        "image": null
+      },
+      {
+        "text": "Don't go straight or turn right",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-095.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7869,
+      "greenScores": [
+        0.7869,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-096",
+    "number": 96,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 48,
+      "cardIndexOnPage": 2,
+      "xref": 283,
+      "cardImage": "qa/extracted/cards/question-096-card.png",
+      "grid": {
+        "top": 338,
+        "middle": 557,
+        "bottom": 774,
+        "midX": 600
+      }
+    },
+    "text": "What is the method for checking for any oil leakage from the engine?",
+    "options": [
+      {
+        "text": "Notice the loud noise of the engine.",
+        "image": null
+      },
+      {
+        "text": "Look at the parking area and observe the joint or engine joints.",
+        "image": null
+      },
+      {
+        "text": "Observe the smell of engine oil.",
+        "image": null
+      },
+      {
+        "text": "Observe the high temperature of the engine.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7954,
+      "greenScores": [
+        0.0,
+        0.7954,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-097",
+    "number": 97,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 49,
+      "cardIndexOnPage": 1,
+      "xref": 286,
+      "cardImage": "qa/extracted/cards/question-097-card.png",
+      "grid": {
+        "top": 335,
+        "middle": 554,
+        "bottom": 774,
+        "midX": 604
+      }
+    },
+    "text": "Which of the following is an important environmental factor that put driving at night at higher risk of accidents than driving during daytime?",
+    "options": [
+      {
+        "text": "Drive while being drunk.",
+        "image": null
+      },
+      {
+        "text": "Driver's physical condition and car's condition are not ready",
+        "image": null
+      },
+      {
+        "text": "The driver falls asleep while driving due to fatigue.",
+        "image": null
+      },
+      {
+        "text": "Insufficient light and visibility while driving.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7958,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7958
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-098",
+    "number": 98,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 49,
+      "cardIndexOnPage": 2,
+      "xref": 287,
+      "cardImage": "qa/extracted/cards/question-098-card.png",
+      "grid": {
+        "top": 328,
+        "middle": 547,
+        "bottom": 762,
+        "midX": 600
+      }
+    },
+    "text": "When making a right turn onto a secondary road, why should you check the right mirror before making the turn?",
+    "options": [
+      {
+        "text": "To detect vehicles that will overtake",
+        "image": null
+      },
+      {
+        "text": "To detect pedestrians crossing the street",
+        "image": null
+      },
+      {
+        "text": "To see if there are vehicles exiting",
+        "image": null
+      },
+      {
+        "text": "To see if the secondary road is empty",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8122,
+      "greenScores": [
+        0.8122,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-099",
+    "number": 99,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 50,
+      "cardIndexOnPage": 1,
+      "xref": 290,
+      "cardImage": "qa/extracted/cards/question-099-card.png",
+      "grid": {
+        "top": 332,
+        "middle": 551,
+        "bottom": 771,
+        "midX": 605
+      }
+    },
+    "text": "From the pictures, which one is correct?",
+    "options": [
+      {
+        "text": "Option 1",
+        "image": "images/options/question-099-option-1.png"
+      },
+      {
+        "text": "Option 2",
+        "image": "images/options/question-099-option-2.png"
+      },
+      {
+        "text": "Option 3",
+        "image": "images/options/question-099-option-3.png"
+      },
+      {
+        "text": "Option 4",
+        "image": "images/options/question-099-option-4.png"
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.4852,
+      "greenScores": [
+        0.4852,
+        0.0026,
+        0.0,
+        0.0033
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-100",
+    "number": 100,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 50,
+      "cardIndexOnPage": 2,
+      "xref": 291,
+      "cardImage": "qa/extracted/cards/question-100-card.png",
+      "grid": {
+        "top": 332,
+        "middle": 551,
+        "bottom": 771,
+        "midX": 601
+      }
+    },
+    "text": "How often should your car tyres be checked?",
+    "options": [
+      {
+        "text": "Once a day",
+        "image": null
+      },
+      {
+        "text": "Once a month",
+        "image": null
+      },
+      {
+        "text": "Once a week",
+        "image": null
+      },
+      {
+        "text": "Every time before use.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8091,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8091
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-101",
+    "number": 101,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 51,
+      "cardIndexOnPage": 1,
+      "xref": 294,
+      "cardImage": "qa/extracted/cards/question-101-card.png",
+      "grid": {
+        "top": 325,
+        "middle": 544,
+        "bottom": 762,
+        "midX": 602
+      }
+    },
+    "text": "In which cases is it common to look over your shoulder to the side and back?",
+    "options": [
+      {
+        "text": "Changing lanes",
+        "image": null
+      },
+      {
+        "text": "Overtaking on the left",
+        "image": null
+      },
+      {
+        "text": "Turning left",
+        "image": null
+      },
+      {
+        "text": "Turning into an alley",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8172,
+      "greenScores": [
+        0.8172,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-102",
+    "number": 102,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 51,
+      "cardIndexOnPage": 2,
+      "xref": 295,
+      "cardImage": "qa/extracted/cards/question-102-card.png",
+      "grid": {
+        "top": 336,
+        "middle": 555,
+        "bottom": 765,
+        "midX": 602
+      }
+    },
+    "text": "If the heavy rain causes bad visibilty, what should the drivers do?",
+    "options": [
+      {
+        "text": "Park at the safe area. Turn on the headlights and the emergency lights.",
+        "image": null
+      },
+      {
+        "text": "Turn on headlights and speed up through the area with heavy rain.",
+        "image": null
+      },
+      {
+        "text": "Park the car immediately.",
+        "image": null
+      },
+      {
+        "text": "Accelerate through rainy areas.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7951,
+      "greenScores": [
+        0.7951,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-103",
+    "number": 103,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 52,
+      "cardIndexOnPage": 1,
+      "xref": 298,
+      "cardImage": "qa/extracted/cards/question-103-card.png",
+      "grid": {
+        "top": 333,
+        "middle": 552,
+        "bottom": 772,
+        "midX": 598
+      }
+    },
+    "text": "How far must a car maintain its distance from the vehicle in front?",
+    "options": [
+      {
+        "text": "Not less than 3 metres",
+        "image": null
+      },
+      {
+        "text": "Not less than 2 metres",
+        "image": null
+      },
+      {
+        "text": "Not less than 1 metre",
+        "image": null
+      },
+      {
+        "text": "At a distance that can stop the car safely when the car ahead stops.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7883,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7883
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-104",
+    "number": 104,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 52,
+      "cardIndexOnPage": 2,
+      "xref": 299,
+      "cardImage": "qa/extracted/cards/question-104-card.png",
+      "grid": {
+        "top": 337,
+        "middle": 556,
+        "bottom": 776,
+        "midX": 611
+      }
+    },
+    "text": "Which is a safe driving technique when tralleving along a bend?",
+    "options": [
+      {
+        "text": "Press the brake pedal suddenly while in the curve.",
+        "image": null
+      },
+      {
+        "text": "Changing gear while entering the curve.",
+        "image": null
+      },
+      {
+        "text": "Reduce speed before curve.",
+        "image": null
+      },
+      {
+        "text": "Use higher speed than specified.",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7971,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.7971,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-105",
+    "number": 105,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 53,
+      "cardIndexOnPage": 1,
+      "xref": 302,
+      "cardImage": "qa/extracted/cards/question-105-card.png",
+      "grid": {
+        "top": 335,
+        "middle": 554,
+        "bottom": 774,
+        "midX": 602
+      }
+    },
+    "text": "When the driver sees this road marking, what should the driver do?",
+    "options": [
+      {
+        "text": "Increase caution then park the car",
+        "image": null
+      },
+      {
+        "text": "Increase caution at the pick- up areas",
+        "image": null
+      },
+      {
+        "text": "Increase caution and stop the car",
+        "image": null
+      },
+      {
+        "text": "Drive slowly if it is not safe for other vehicles or pedestrian in the lane ahead. Have to stop before give way lines.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": "images/question-105.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7689,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7689
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-106",
+    "number": 106,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 53,
+      "cardIndexOnPage": 2,
+      "xref": 303,
+      "cardImage": "qa/extracted/cards/question-106-card.png",
+      "grid": {
+        "top": 338,
+        "middle": 557,
+        "bottom": 775,
+        "midX": 602
+      }
+    },
+    "text": "Which of the following shows a driver's awareness of driving safely and avoiding risky behaviour?",
+    "options": [
+      {
+        "text": "Tuning the car engine to make noise overthe legal limit.",
+        "image": null
+      },
+      {
+        "text": "Following traffic rules at all times without waiting for traffic police",
+        "image": null
+      },
+      {
+        "text": "Turn on emergency lights when parking at No Parking area.",
+        "image": null
+      },
+      {
+        "text": "Modifying the car headlight illumination to a level not specified by law.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7905,
+      "greenScores": [
+        0.0,
+        0.7905,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-107",
+    "number": 107,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 54,
+      "cardIndexOnPage": 1,
+      "xref": 306,
+      "cardImage": "qa/extracted/cards/question-107-card.png",
+      "grid": {
+        "top": 334,
+        "middle": 553,
+        "bottom": 773,
+        "midX": 603
+      }
+    },
+    "text": "What is the speed limit WITHIN Bangkok, Pattaya City and other metropolitan districts?",
+    "options": [
+      {
+        "text": "Up to 100 km/h",
+        "image": null
+      },
+      {
+        "text": "Up to 80 km/h",
+        "image": null
+      },
+      {
+        "text": "Up to 60 km.",
+        "image": null
+      },
+      {
+        "text": "Up to 90 km/h",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.818,
+      "greenScores": [
+        0.0,
+        0.818,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-108",
+    "number": 108,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 54,
+      "cardIndexOnPage": 2,
+      "xref": 307,
+      "cardImage": "qa/extracted/cards/question-108-card.png",
+      "grid": {
+        "top": 332,
+        "middle": 551,
+        "bottom": 771,
+        "midX": 604
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Slow down and be careful. There may be cars merging from the left ahead.",
+        "image": null
+      },
+      {
+        "text": "Slow down and be cautious. The road ahead is a sharp curve to the left",
+        "image": null
+      },
+      {
+        "text": "Slow down and be careful. Curve left ahead",
+        "image": null
+      },
+      {
+        "text": "Slow down and be careful. Right curve ahead.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-108.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7913,
+      "greenScores": [
+        0.7913,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-109",
+    "number": 109,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 55,
+      "cardIndexOnPage": 1,
+      "xref": 310,
+      "cardImage": "qa/extracted/cards/question-109-card.png",
+      "grid": {
+        "top": 332,
+        "middle": 551,
+        "bottom": 770,
+        "midX": 605
+      }
+    },
+    "text": "Why do you need to wind down the window to allow water to flow into the car when it is sinking in the water?",
+    "options": [
+      {
+        "text": "To breathe in the air as much as possible",
+        "image": null
+      },
+      {
+        "text": "In order not to break the car window.",
+        "image": null
+      },
+      {
+        "text": "To adjust the pressure in the car and outside the car to be equal.",
+        "image": null
+      },
+      {
+        "text": "To make an exit for those in the car.",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7905,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.7905,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-110",
+    "number": 110,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 55,
+      "cardIndexOnPage": 2,
+      "xref": 311,
+      "cardImage": "qa/extracted/cards/question-110-card.png",
+      "grid": {
+        "top": 331,
+        "middle": 550,
+        "bottom": 770,
+        "midX": 606
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Straight ahead but do not turn left",
+        "image": null
+      },
+      {
+        "text": "Don't go straight or turn right",
+        "image": null
+      },
+      {
+        "text": "Don't go straight or turn left",
+        "image": null
+      },
+      {
+        "text": "Straight ahead or turn left",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": "images/question-110.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8037,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8037
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-111",
+    "number": 111,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 56,
+      "cardIndexOnPage": 1,
+      "xref": 314,
+      "cardImage": "qa/extracted/cards/question-111-card.png",
+      "grid": {
+        "top": 331,
+        "middle": 550,
+        "bottom": 770,
+        "midX": 604
+      }
+    },
+    "text": "What should you do when you drive a car through smoke or rain?",
+    "options": [
+      {
+        "text": "Turn on the dim lights",
+        "image": null
+      },
+      {
+        "text": "Drive slowly without turning on the lights.",
+        "image": null
+      },
+      {
+        "text": "Blow the horn and drive to prevent the car behind hitting you.",
+        "image": null
+      },
+      {
+        "text": "Turn on the front lights",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8041,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8041
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-112",
+    "number": 112,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 56,
+      "cardIndexOnPage": 2,
+      "xref": 315,
+      "cardImage": "qa/extracted/cards/question-112-card.png",
+      "grid": {
+        "top": 333,
+        "middle": 552,
+        "bottom": 772,
+        "midX": 604
+      }
+    },
+    "text": "All medicines from pharmacies can be taken without having any effect on driving. True or false.",
+    "options": [
+      {
+        "text": "No",
+        "image": null
+      },
+      {
+        "text": "Depending on the type of vehicle driven",
+        "image": null
+      },
+      {
+        "text": "Depending on food taken",
+        "image": null
+      },
+      {
+        "text": "Yes",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8202,
+      "greenScores": [
+        0.8202,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-113",
+    "number": 113,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 57,
+      "cardIndexOnPage": 1,
+      "xref": 318,
+      "cardImage": "qa/extracted/cards/question-113-card.png",
+      "grid": {
+        "top": 334,
+        "middle": 553,
+        "bottom": 773,
+        "midX": 608
+      }
+    },
+    "text": "What is Hazard Perception?",
+    "options": [
+      {
+        "text": "Keeping a safe distance, seeing-observing-analyzing, reacting and responding to avoid accidents",
+        "image": null
+      },
+      {
+        "text": "See-observe-analyze, maintain a safe distance, motor vehicle insurance claim",
+        "image": null
+      },
+      {
+        "text": "Keeping a safe distance, seeing-observing-analyzing, helping victims",
+        "image": null
+      },
+      {
+        "text": "Keeping a safe distance, accelerating the car, reporting the accident",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7754,
+      "greenScores": [
+        0.7754,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-114",
+    "number": 114,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 57,
+      "cardIndexOnPage": 2,
+      "xref": 319,
+      "cardImage": "qa/extracted/cards/question-114-card.png",
+      "grid": {
+        "top": 338,
+        "middle": 557,
+        "bottom": 776,
+        "midX": 607
+      }
+    },
+    "text": "What is the advantage of the 3-seconds safety rule?",
+    "options": [
+      {
+        "text": "The driver can avoid the tailpipe of the vehicle in front",
+        "image": null
+      },
+      {
+        "text": "The driver can maintain a safe distance from other vehicles while driving at any speed",
+        "image": null
+      },
+      {
+        "text": "The driver can estimate the distance to overtake",
+        "image": null
+      },
+      {
+        "text": "The driver can accelerate at any time",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7886,
+      "greenScores": [
+        0.0,
+        0.7886,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-115",
+    "number": 115,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 58,
+      "cardIndexOnPage": 1,
+      "xref": 322,
+      "cardImage": "qa/extracted/cards/question-115-card.png",
+      "grid": {
+        "top": 341,
+        "middle": 560,
+        "bottom": 780,
+        "midX": 601
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Driving to the left of the roundabout and stop to allow the car on the roundabout to go first.",
+        "image": null
+      },
+      {
+        "text": "One way on the left.",
+        "image": null
+      },
+      {
+        "text": "Drive or insert another car in the roundabout.",
+        "image": null
+      },
+      {
+        "text": "Drive all the cars on the right side of the roundabout.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-115.png",
+    "confidence": {
+      "correctAnswerDetection": 0.788,
+      "greenScores": [
+        0.788,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-116",
+    "number": 116,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 58,
+      "cardIndexOnPage": 2,
+      "xref": 323,
+      "cardImage": "qa/extracted/cards/question-116-card.png",
+      "grid": {
+        "top": 339,
+        "middle": 558,
+        "bottom": 778,
+        "midX": 610
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Slow down and keep left. The road ahead is one way.",
+        "image": null
+      },
+      {
+        "text": "Slow down and keep left. The road ahead is the one way left.",
+        "image": null
+      },
+      {
+        "text": "Slow down and keep left. One way on the right ahead.",
+        "image": null
+      },
+      {
+        "text": "Slow down and keep left. Be careful of the oncoming traffic.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": "images/question-116.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7825,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7825
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-117",
+    "number": 117,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 59,
+      "cardIndexOnPage": 1,
+      "xref": 326,
+      "cardImage": "qa/extracted/cards/question-117-card.png",
+      "grid": {
+        "top": 334,
+        "middle": 553,
+        "bottom": 773,
+        "midX": 610
+      }
+    },
+    "text": "What is the purpose of looking over the shoulder to the side and behind?",
+    "options": [
+      {
+        "text": "Check the right-side mirror",
+        "image": null
+      },
+      {
+        "text": "Check for blind spots",
+        "image": null
+      },
+      {
+        "text": "Check the tire",
+        "image": null
+      },
+      {
+        "text": "Check the left side mirror",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8131,
+      "greenScores": [
+        0.0,
+        0.8131,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-118",
+    "number": 118,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 59,
+      "cardIndexOnPage": 2,
+      "xref": 327,
+      "cardImage": "qa/extracted/cards/question-118-card.png",
+      "grid": {
+        "top": 334,
+        "middle": 553,
+        "bottom": 773,
+        "midX": 600
+      }
+    },
+    "text": "Which of the following does NOT cause car engine start failure?",
+    "options": [
+      {
+        "text": "Battery terminals loose",
+        "image": null
+      },
+      {
+        "text": "Belt slack",
+        "image": null
+      },
+      {
+        "text": "Starter motor breaks down",
+        "image": null
+      },
+      {
+        "text": "Fuel running out",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8117,
+      "greenScores": [
+        0.0,
+        0.8117,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-119",
+    "number": 119,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 60,
+      "cardIndexOnPage": 1,
+      "xref": 330,
+      "cardImage": "qa/extracted/cards/question-119-card.png",
+      "grid": {
+        "top": 337,
+        "middle": 556,
+        "bottom": 774,
+        "midX": 593
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Stop for all kinds of vehicle.",
+        "image": null
+      },
+      {
+        "text": "Park all vehicles",
+        "image": null
+      },
+      {
+        "text": "No parking for all vehicles",
+        "image": null
+      },
+      {
+        "text": "All cars cannot stop.",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": "images/question-119.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8211,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8211,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-120",
+    "number": 120,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 60,
+      "cardIndexOnPage": 2,
+      "xref": 331,
+      "cardImage": "qa/extracted/cards/question-120-card.png",
+      "grid": {
+        "top": 339,
+        "middle": 558,
+        "bottom": 778,
+        "midX": 600
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Slow down. Increase caution, The road ahead is narrow bridge.",
+        "image": null
+      },
+      {
+        "text": "Slow down. Steep hill ascent ahead.",
+        "image": null
+      },
+      {
+        "text": "Slow down Increase caution. Steep hill descent ahead.",
+        "image": null
+      },
+      {
+        "text": "Slow down and be careful. The way forward requires a left diverted lane.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": "images/question-120.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7884,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7884
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-121",
+    "number": 121,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 61,
+      "cardIndexOnPage": 1,
+      "xref": 334,
+      "cardImage": "qa/extracted/cards/question-121-card.png",
+      "grid": {
+        "top": 323,
+        "middle": 542,
+        "bottom": 762,
+        "midX": 604
+      }
+    },
+    "text": "Which is the wrong way of using clutch?",
+    "options": [
+      {
+        "text": "While driving down the steep slope.",
+        "image": null
+      },
+      {
+        "text": "While changing the gear.",
+        "image": null
+      },
+      {
+        "text": "While starting the engine.",
+        "image": null
+      },
+      {
+        "text": "While stopping",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8062,
+      "greenScores": [
+        0.8062,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-122",
+    "number": 122,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 61,
+      "cardIndexOnPage": 2,
+      "xref": 335,
+      "cardImage": "qa/extracted/cards/question-122-card.png",
+      "grid": {
+        "top": 321,
+        "middle": 540,
+        "bottom": 760,
+        "midX": 601
+      }
+    },
+    "text": "What does this road marking mean?",
+    "options": [
+      {
+        "text": "Stop-and-go zone",
+        "image": null
+      },
+      {
+        "text": "Stop area",
+        "image": null
+      },
+      {
+        "text": "Safety zone or coloured island.",
+        "image": null
+      },
+      {
+        "text": "Car Park areas",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": "images/question-122.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8089,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8089,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-123",
+    "number": 123,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 62,
+      "cardIndexOnPage": 1,
+      "xref": 338,
+      "cardImage": "qa/extracted/cards/question-123-card.png",
+      "grid": {
+        "top": 324,
+        "middle": 543,
+        "bottom": 762,
+        "midX": 601
+      }
+    },
+    "text": "Which of the following has the greatest impact in an accident situation?",
+    "options": [
+      {
+        "text": "Driver being unprepared.",
+        "image": null
+      },
+      {
+        "text": "Movement of the car or pedestrian.",
+        "image": null
+      },
+      {
+        "text": "Road surface.",
+        "image": null
+      },
+      {
+        "text": "Geographical features.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8149,
+      "greenScores": [
+        0.8149,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-124",
+    "number": 124,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 62,
+      "cardIndexOnPage": 2,
+      "xref": 339,
+      "cardImage": "qa/extracted/cards/question-124-card.png",
+      "grid": {
+        "top": 324,
+        "middle": 543,
+        "bottom": 760,
+        "midX": 603
+      }
+    },
+    "text": "Why do cars often slip after it has been raining?",
+    "options": [
+      {
+        "text": "Concrete road absorbs rainwater well.",
+        "image": null
+      },
+      {
+        "text": "Rain will rinse the road clean.",
+        "image": null
+      },
+      {
+        "text": "Rain water will make coat the tyres making them slippy.",
+        "image": null
+      },
+      {
+        "text": "Rain causes the road to be bumpy.",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7953,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.7953,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-125",
+    "number": 125,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 63,
+      "cardIndexOnPage": 1,
+      "xref": 342,
+      "cardImage": "qa/extracted/cards/question-125-card.png",
+      "grid": {
+        "top": 340,
+        "middle": 559,
+        "bottom": 778,
+        "midX": 610
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Straight ahead or turn right",
+        "image": null
+      },
+      {
+        "text": "Don't go straight or turn left",
+        "image": null
+      },
+      {
+        "text": "Don't go straight or turn right",
+        "image": null
+      },
+      {
+        "text": "Straight ahead or turn left",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-125.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8016,
+      "greenScores": [
+        0.8016,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-126",
+    "number": 126,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 63,
+      "cardIndexOnPage": 2,
+      "xref": 343,
+      "cardImage": "qa/extracted/cards/question-126-card.png",
+      "grid": {
+        "top": 321,
+        "middle": 540,
+        "bottom": 760,
+        "midX": 604
+      }
+    },
+    "text": "What should be done prior to turning right from the main road into the secondary road?",
+    "options": [
+      {
+        "text": "Check whether there are vehicles about to overtake",
+        "image": null
+      },
+      {
+        "text": "Turn off the right indicator light",
+        "image": null
+      },
+      {
+        "text": "Stop the car and pull the hand brake",
+        "image": null
+      },
+      {
+        "text": "Use gear 1",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8007,
+      "greenScores": [
+        0.8007,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-127",
+    "number": 127,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 64,
+      "cardIndexOnPage": 1,
+      "xref": 346,
+      "cardImage": "qa/extracted/cards/question-127-card.png",
+      "grid": {
+        "top": 330,
+        "middle": 549,
+        "bottom": 769,
+        "midX": 611
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Turn left",
+        "image": null
+      },
+      {
+        "text": "Turn right",
+        "image": null
+      },
+      {
+        "text": "Do not turn right",
+        "image": null
+      },
+      {
+        "text": "Do not turn left",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": "images/question-127.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8076,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8076
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-128",
+    "number": 128,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 64,
+      "cardIndexOnPage": 2,
+      "xref": 347,
+      "cardImage": "qa/extracted/cards/question-128-card.png",
+      "grid": {
+        "top": 316,
+        "middle": 535,
+        "bottom": 755,
+        "midX": 604
+      }
+    },
+    "text": "Which one is correct for driving?",
+    "options": [
+      {
+        "text": "Driving at a speed not exceeding the limit by law.",
+        "image": null
+      },
+      {
+        "text": "Drive in a way that obstructs the traffic.",
+        "image": null
+      },
+      {
+        "text": "Overtaking in the tunnel",
+        "image": null
+      },
+      {
+        "text": "Drive over the lane diving lines.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.801,
+      "greenScores": [
+        0.801,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-129",
+    "number": 129,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 65,
+      "cardIndexOnPage": 1,
+      "xref": 350,
+      "cardImage": "qa/extracted/cards/question-129-card.png",
+      "grid": {
+        "top": 323,
+        "middle": 542,
+        "bottom": 759,
+        "midX": 594
+      }
+    },
+    "text": "Which of the following shows a driver's awareness of driving safely and avoiding risky behaviour?",
+    "options": [
+      {
+        "text": "Turn on emergency lights when parking at No Parking area.",
+        "image": null
+      },
+      {
+        "text": "Modifying the car headlight illumination to a level not specified by law.",
+        "image": null
+      },
+      {
+        "text": "Tuning the car engine to make noise overthe legal limit.",
+        "image": null
+      },
+      {
+        "text": "Following traffic rules at all times without waiting for traffic police",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7852,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7852
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-130",
+    "number": 130,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 65,
+      "cardIndexOnPage": 2,
+      "xref": 351,
+      "cardImage": "qa/extracted/cards/question-130-card.png",
+      "grid": {
+        "top": 319,
+        "middle": 538,
+        "bottom": 758,
+        "midX": 606
+      }
+    },
+    "text": "When the driver sees this road marking, what should the driver do?",
+    "options": [
+      {
+        "text": "Increase caution. Do not change lanes",
+        "image": null
+      },
+      {
+        "text": "Slow down and drive straddling the line.",
+        "image": null
+      },
+      {
+        "text": "Increase caution and Do not overtake",
+        "image": null
+      },
+      {
+        "text": "Drive in the traffic lane. Do not straddle the line, but can overtake.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": "images/question-130.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7899,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7899
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-131",
+    "number": 131,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 66,
+      "cardIndexOnPage": 1,
+      "xref": 354,
+      "cardImage": "qa/extracted/cards/question-131-card.png",
+      "grid": {
+        "top": 324,
+        "middle": 543,
+        "bottom": 763,
+        "midX": 594
+      }
+    },
+    "text": "What should you do if you spot a driver making a U- turn and merging into your lane?",
+    "options": [
+      {
+        "text": "Be kind, reduce speed and give way to the driver.",
+        "image": null
+      },
+      {
+        "text": "Dodge away by overtaking to another lane.",
+        "image": null
+      },
+      {
+        "text": "Accelerate to request way as disapproved signal to make a U- turn",
+        "image": null
+      },
+      {
+        "text": "Be irriatated. Honk the horn but stop.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8151,
+      "greenScores": [
+        0.8151,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-132",
+    "number": 132,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 66,
+      "cardIndexOnPage": 2,
+      "xref": 355,
+      "cardImage": "qa/extracted/cards/question-132-card.png",
+      "grid": {
+        "top": 324,
+        "middle": 543,
+        "bottom": 760,
+        "midX": 598
+      }
+    },
+    "text": "Which is the WRONG action to take when opening your door while the car is sinking into the water?",
+    "options": [
+      {
+        "text": "Try to start the engine.",
+        "image": null
+      },
+      {
+        "text": "Unlock all doors.",
+        "image": null
+      },
+      {
+        "text": "Open the door to make the inside and outside pressure equally the same.",
+        "image": null
+      },
+      {
+        "text": "Wind down the window to let the water in the car to adjust the pressure.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8206,
+      "greenScores": [
+        0.8206,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-133",
+    "number": 133,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 67,
+      "cardIndexOnPage": 1,
+      "xref": 358,
+      "cardImage": "qa/extracted/cards/question-133-card.png",
+      "grid": {
+        "top": 320,
+        "middle": 539,
+        "bottom": 759,
+        "midX": 601
+      }
+    },
+    "text": "What safety measures must be taken when driving through intersections?",
+    "options": [
+      {
+        "text": "When seeing the light warning signals at the intersection, drive as usual",
+        "image": null
+      },
+      {
+        "text": "If there are no traffic light signals, let the larger vehicles pass through the intersection first",
+        "image": null
+      },
+      {
+        "text": "When Warning Signs are shown at the intersection, drive at normal speed.",
+        "image": null
+      },
+      {
+        "text": "Let the car in the intersection go first.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7989,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7989
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-134",
+    "number": 134,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 67,
+      "cardIndexOnPage": 2,
+      "xref": 359,
+      "cardImage": "qa/extracted/cards/question-134-card.png",
+      "grid": {
+        "top": 323,
+        "middle": 542,
+        "bottom": 762,
+        "midX": 600
+      }
+    },
+    "text": "While driving, what documents must the driver have as well as the driver's licence?",
+    "options": [
+      {
+        "text": "I.D. Card",
+        "image": null
+      },
+      {
+        "text": "House registration",
+        "image": null
+      },
+      {
+        "text": "Copy of car registration",
+        "image": null
+      },
+      {
+        "text": "Social Security Card",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8131,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8131,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-135",
+    "number": 135,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 68,
+      "cardIndexOnPage": 1,
+      "xref": 362,
+      "cardImage": "qa/extracted/cards/question-135-card.png",
+      "grid": {
+        "top": 325,
+        "middle": 544,
+        "bottom": 764,
+        "midX": 603
+      }
+    },
+    "text": "While waiting for the lights signal at the crossroads then the traffic light turns green, what should you do?",
+    "options": [
+      {
+        "text": "Check traffic around first, move off when safe to do so",
+        "image": null
+      },
+      {
+        "text": "Drive through the intersection without delay so not wasting time for the car behind.",
+        "image": null
+      },
+      {
+        "text": "Wait until the car behind gives the horn signal and then move of f.",
+        "image": null
+      },
+      {
+        "text": "Whatever. Depending on the driver.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8008,
+      "greenScores": [
+        0.8008,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-136",
+    "number": 136,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 68,
+      "cardIndexOnPage": 2,
+      "xref": 363,
+      "cardImage": "qa/extracted/cards/question-136-card.png",
+      "grid": {
+        "top": 331,
+        "middle": 550,
+        "bottom": 770,
+        "midX": 602
+      }
+    },
+    "text": "What is the penalty for driving without a licence?",
+    "options": [
+      {
+        "text": "A fine not exceeding 2,000 baht",
+        "image": null
+      },
+      {
+        "text": "A fine not exceeding 5,000 baht",
+        "image": null
+      },
+      {
+        "text": "Imprisonment of up to 1 month or fine not exceeding 1,000 Baht or both.",
+        "image": null
+      },
+      {
+        "text": "Imprisonment up to 1 year",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7905,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.7905,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-137",
+    "number": 137,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 69,
+      "cardIndexOnPage": 1,
+      "xref": 366,
+      "cardImage": "qa/extracted/cards/question-137-card.png",
+      "grid": {
+        "top": 338,
+        "middle": 557,
+        "bottom": 777,
+        "midX": 600
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Slow down. Be careful of bicycles lanes.",
+        "image": null
+      },
+      {
+        "text": "Slow down and be careful. U- turn is allowed.",
+        "image": null
+      },
+      {
+        "text": "Slow down, be careful as it is pedestrian crossing.",
+        "image": null
+      },
+      {
+        "text": "Slow down, be careful and stop the car to pedestrian crossing.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": "images/question-137.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7846,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7846
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-138",
+    "number": 138,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 69,
+      "cardIndexOnPage": 2,
+      "xref": 367,
+      "cardImage": "qa/extracted/cards/question-138-card.png",
+      "grid": {
+        "top": 326,
+        "middle": 545,
+        "bottom": 765,
+        "midX": 603
+      }
+    },
+    "text": "How far must a car maintain its distance from the vehicle in front?",
+    "options": [
+      {
+        "text": "At a distance that can stop the car safely when the car ahead stops.",
+        "image": null
+      },
+      {
+        "text": "Not less than 2 metres",
+        "image": null
+      },
+      {
+        "text": "Not less than 1 metre",
+        "image": null
+      },
+      {
+        "text": "Not less than 3 metres",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7959,
+      "greenScores": [
+        0.7959,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-139",
+    "number": 139,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 70,
+      "cardIndexOnPage": 1,
+      "xref": 370,
+      "cardImage": "qa/extracted/cards/question-139-card.png",
+      "grid": {
+        "top": 323,
+        "middle": 542,
+        "bottom": 762,
+        "midX": 603
+      }
+    },
+    "text": "Which of the following consumes a large amount of fuel?",
+    "options": [
+      {
+        "text": "Using tires with too much pressure",
+        "image": null
+      },
+      {
+        "text": "Using new tires",
+        "image": null
+      },
+      {
+        "text": "Using tires from different brands",
+        "image": null
+      },
+      {
+        "text": "Using tires with too low pressure",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8057,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8057
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-140",
+    "number": 140,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 70,
+      "cardIndexOnPage": 2,
+      "xref": 371,
+      "cardImage": "qa/extracted/cards/question-140-card.png",
+      "grid": {
+        "top": 324,
+        "middle": 543,
+        "bottom": 763,
+        "midX": 602
+      }
+    },
+    "text": "When should the oil level in the engine be checked?",
+    "options": [
+      {
+        "text": "Right after turning off the engine.",
+        "image": null
+      },
+      {
+        "text": "As the engine runs",
+        "image": null
+      },
+      {
+        "text": "While the engine is cool.",
+        "image": null
+      },
+      {
+        "text": "While parking the car on the hill.",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.81,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.81,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-141",
+    "number": 141,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 71,
+      "cardIndexOnPage": 1,
+      "xref": 374,
+      "cardImage": "qa/extracted/cards/question-141-card.png",
+      "grid": {
+        "top": 330,
+        "middle": 549,
+        "bottom": 769,
+        "midX": 597
+      }
+    },
+    "text": "Can a person who has lost his right arm be allowed to drive?",
+    "options": [
+      {
+        "text": "Yes for all cases.",
+        "image": null
+      },
+      {
+        "text": "Not for all cases.",
+        "image": null
+      },
+      {
+        "text": "Yes, but must show the ability to drive and control the vehicle well.",
+        "image": null
+      },
+      {
+        "text": "Only private vehicles.",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7999,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.7999,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-142",
+    "number": 142,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 71,
+      "cardIndexOnPage": 2,
+      "xref": 375,
+      "cardImage": "qa/extracted/cards/question-142-card.png",
+      "grid": {
+        "top": 329,
+        "middle": 548,
+        "bottom": 768,
+        "midX": 599
+      }
+    },
+    "text": "How often should your car tyres be checked?",
+    "options": [
+      {
+        "text": "Once a week",
+        "image": null
+      },
+      {
+        "text": "Once a day",
+        "image": null
+      },
+      {
+        "text": "Every time before use.",
+        "image": null
+      },
+      {
+        "text": "Once a month",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8158,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8158,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-143",
+    "number": 143,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 72,
+      "cardIndexOnPage": 1,
+      "xref": 378,
+      "cardImage": "qa/extracted/cards/question-143-card.png",
+      "grid": {
+        "top": 329,
+        "middle": 548,
+        "bottom": 767,
+        "midX": 601
+      }
+    },
+    "text": "Which of the following is the greatest benefit of using low gear while descending?",
+    "options": [
+      {
+        "text": "Reduce wear of brake pads.",
+        "image": null
+      },
+      {
+        "text": "To delay the speed of the car",
+        "image": null
+      },
+      {
+        "text": "Fuel saving",
+        "image": null
+      },
+      {
+        "text": "Increase the stability of the Car.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8066,
+      "greenScores": [
+        0.0,
+        0.8066,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-144",
+    "number": 144,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 72,
+      "cardIndexOnPage": 2,
+      "xref": 379,
+      "cardImage": "qa/extracted/cards/question-144-card.png",
+      "grid": {
+        "top": 331,
+        "middle": 550,
+        "bottom": 770,
+        "midX": 600
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "School ahead. Slow down. Be aware because it is for pedestrians only.",
+        "image": null
+      },
+      {
+        "text": "Slow down School ahead. Be cautious of bicycle users.",
+        "image": null
+      },
+      {
+        "text": "School ahead. Slow down, Accident and danger from oncoming traffic.",
+        "image": null
+      },
+      {
+        "text": "In front of the school slow down, be cautious of the school children.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": "images/question-144.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7863,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7863
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-145",
+    "number": 145,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 73,
+      "cardIndexOnPage": 1,
+      "xref": 382,
+      "cardImage": "qa/extracted/cards/question-145-card.png",
+      "grid": {
+        "top": 334,
+        "middle": 553,
+        "bottom": 771,
+        "midX": 601
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Slow down and be careful of the oncoming traffic from the other side of the bridge.",
+        "image": null
+      },
+      {
+        "text": "Slow down and be cautious. The road ahead is narrow.",
+        "image": null
+      },
+      {
+        "text": "Slow down and be cautious. Left narrow lane ahead.",
+        "image": null
+      },
+      {
+        "text": "Slow down and be cautious as the road ahead has fewer traffic lanes.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-145.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7909,
+      "greenScores": [
+        0.7909,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-146",
+    "number": 146,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 73,
+      "cardIndexOnPage": 2,
+      "xref": 383,
+      "cardImage": "qa/extracted/cards/question-146-card.png",
+      "grid": {
+        "top": 336,
+        "middle": 555,
+        "bottom": 775,
+        "midX": 605
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Drive slower and be careful. Zoo ahead.",
+        "image": null
+      },
+      {
+        "text": "Drive slowly and carefully, there may be animals crossing the road.",
+        "image": null
+      },
+      {
+        "text": "Slow down and beware of pedestrians crossing.",
+        "image": null
+      },
+      {
+        "text": "Drive slowly and watch out for school children.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": "images/question-146.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7897,
+      "greenScores": [
+        0.0,
+        0.7897,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-147",
+    "number": 147,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 74,
+      "cardIndexOnPage": 1,
+      "xref": 386,
+      "cardImage": "qa/extracted/cards/question-147-card.png",
+      "grid": {
+        "top": 331,
+        "middle": 550,
+        "bottom": 767,
+        "midX": 602
+      }
+    },
+    "text": "From the picture, what must this driver do?",
+    "options": [
+      {
+        "text": "Stop the car and wait for the car ahead to pass first.",
+        "image": null
+      },
+      {
+        "text": "Drive the car immediately because there is a give way sign.",
+        "image": null
+      },
+      {
+        "text": "Slow down and stop over the dashed lines in order to see the car from the right.",
+        "image": null
+      },
+      {
+        "text": "Drive through right away because it is the dash lines.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-147.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8031,
+      "greenScores": [
+        0.8031,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-148",
+    "number": 148,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 74,
+      "cardIndexOnPage": 2,
+      "xref": 387,
+      "cardImage": "qa/extracted/cards/question-148-card.png",
+      "grid": {
+        "top": 328,
+        "middle": 547,
+        "bottom": 767,
+        "midX": 601
+      }
+    },
+    "text": "Which of the following is the most correct action when you want to turn right on a road with oncoming vehicles (with island on the road)?",
+    "options": [
+      {
+        "text": "Drive on the left position of the road",
+        "image": null
+      },
+      {
+        "text": "Stop the car and use the hand brakes and choose low gear",
+        "image": null
+      },
+      {
+        "text": "Keep enough distance from the vehicle in the back",
+        "image": null
+      },
+      {
+        "text": "Stop the car so that the front part of your car does not surpass onto the opposite oncoming lane",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7738,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7738
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-149",
+    "number": 149,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 75,
+      "cardIndexOnPage": 1,
+      "xref": 390,
+      "cardImage": "qa/extracted/cards/question-149-card.png",
+      "grid": {
+        "top": 327,
+        "middle": 546,
+        "bottom": 766,
+        "midX": 600
+      }
+    },
+    "text": "Which of the following is not the purpose of accident prediction?",
+    "options": [
+      {
+        "text": "The driver can respond to the accident that will occur correctly",
+        "image": null
+      },
+      {
+        "text": "The driver can predict the accident",
+        "image": null
+      },
+      {
+        "text": "Reduce the number of serious accidents on the road",
+        "image": null
+      },
+      {
+        "text": "Reduce fuel consumption",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-150",
+    "number": 150,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 75,
+      "cardIndexOnPage": 2,
+      "xref": 391,
+      "cardImage": "qa/extracted/cards/question-150-card.png",
+      "grid": {
+        "top": 328,
+        "middle": 547,
+        "bottom": 767,
+        "midX": 601
+      }
+    },
+    "text": "Within how many days does a car owner have to report a change in car colour?",
+    "options": [
+      {
+        "text": "10 days",
+        "image": null
+      },
+      {
+        "text": "20 days",
+        "image": null
+      },
+      {
+        "text": "15 days",
+        "image": null
+      },
+      {
+        "text": "7 days",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8097,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8097
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-151",
+    "number": 151,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 76,
+      "cardIndexOnPage": 1,
+      "xref": 394,
+      "cardImage": "qa/extracted/cards/question-151-card.png",
+      "grid": {
+        "top": 327,
+        "middle": 546,
+        "bottom": 764,
+        "midX": 599
+      }
+    },
+    "text": "The driver is driving in heavy traffic on a three-lane road and cannot avoid driving in the middle lane, which is flanked by other vehicles. What should the a driver do to be safe?",
+    "options": [
+      {
+        "text": "Change to the right lane",
+        "image": null
+      },
+      {
+        "text": "Turn on the emergency light",
+        "image": null
+      },
+      {
+        "text": "Drive at a low speed",
+        "image": null
+      },
+      {
+        "text": "Drive at a high speed",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8162,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8162,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-152",
+    "number": 152,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 76,
+      "cardIndexOnPage": 2,
+      "xref": 395,
+      "cardImage": "qa/extracted/cards/question-152-card.png",
+      "grid": {
+        "top": 322,
+        "middle": 541,
+        "bottom": 761,
+        "midX": 602
+      }
+    },
+    "text": "Before driving, what should a good driver do to prepare himself?",
+    "options": [
+      {
+        "text": "Take amphetamines",
+        "image": null
+      },
+      {
+        "text": "Drink alcohol",
+        "image": null
+      },
+      {
+        "text": "Have a late night",
+        "image": null
+      },
+      {
+        "text": "Have enough rest",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8063,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8063
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-153",
+    "number": 153,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 77,
+      "cardIndexOnPage": 1,
+      "xref": 398,
+      "cardImage": "qa/extracted/cards/question-153-card.png",
+      "grid": {
+        "top": 328,
+        "middle": 547,
+        "bottom": 767,
+        "midX": 601
+      }
+    },
+    "text": "Before driving into a bend/curve or turning corner, what speed should be used?",
+    "options": [
+      {
+        "text": "The speed to suit the curve or turn.",
+        "image": null
+      },
+      {
+        "text": "Speed up more than ever.",
+        "image": null
+      },
+      {
+        "text": "Use steady speed",
+        "image": null
+      },
+      {
+        "text": "Slow down as much as possible.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8121,
+      "greenScores": [
+        0.8121,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-154",
+    "number": 154,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 77,
+      "cardIndexOnPage": 2,
+      "xref": 399,
+      "cardImage": "qa/extracted/cards/question-154-card.png",
+      "grid": {
+        "top": 330,
+        "middle": 549,
+        "bottom": 769,
+        "midX": 598
+      }
+    },
+    "text": "Which one do you think is the worst driving behaviour?",
+    "options": [
+      {
+        "text": "Slow down to other cars overtaking.",
+        "image": null
+      },
+      {
+        "text": "Drive to the left or give way to the emergency vehicle.",
+        "image": null
+      },
+      {
+        "text": "Driving close to the car in front along with sounding horn.",
+        "image": null
+      },
+      {
+        "text": "Use normal speed when another car flashes asking for way",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8019,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8019,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-155",
+    "number": 155,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 78,
+      "cardIndexOnPage": 1,
+      "xref": 402,
+      "cardImage": "qa/extracted/cards/question-155-card.png",
+      "grid": {
+        "top": 329,
+        "middle": 548,
+        "bottom": 768,
+        "midX": 607
+      }
+    },
+    "text": "At the intersection with no traffic lights, if arriving at the same time, which car has the right to go first?",
+    "options": [
+      {
+        "text": "Both the car A and the car B",
+        "image": null
+      },
+      {
+        "text": "The car B",
+        "image": null
+      },
+      {
+        "text": "The car arriving at the intersection first.",
+        "image": null
+      },
+      {
+        "text": "The car A",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": "images/question-155.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8134,
+      "greenScores": [
+        0.0,
+        0.8134,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-156",
+    "number": 156,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 78,
+      "cardIndexOnPage": 2,
+      "xref": 403,
+      "cardImage": "qa/extracted/cards/question-156-card.png",
+      "grid": {
+        "top": 329,
+        "middle": 548,
+        "bottom": 768,
+        "midX": 607
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Slow down and be cautious. Survey ahead.",
+        "image": null
+      },
+      {
+        "text": "Keep driving slowly and be careful. Men at work",
+        "image": null
+      },
+      {
+        "text": "Slow down. and be cautious Operating machines",
+        "image": null
+      },
+      {
+        "text": "Slow down and be cautious. Workers inspecting construction.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": "images/question-156.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7973,
+      "greenScores": [
+        0.0,
+        0.7973,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-157",
+    "number": 157,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 79,
+      "cardIndexOnPage": 1,
+      "xref": 406,
+      "cardImage": "qa/extracted/cards/question-157-card.png",
+      "grid": {
+        "top": 321,
+        "middle": 540,
+        "bottom": 760,
+        "midX": 599
+      }
+    },
+    "text": "Which one is bad driving behaviour?",
+    "options": [
+      {
+        "text": "Drive without paying consideration to other road users",
+        "image": null
+      },
+      {
+        "text": "Driving outside the town must not exceed 90 km/h",
+        "image": null
+      },
+      {
+        "text": "Driving in the town must not exceed 80 km/h",
+        "image": null
+      },
+      {
+        "text": "Drive slowly and close to the left edge.",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8057,
+      "greenScores": [
+        0.8057,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-158",
+    "number": 158,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 79,
+      "cardIndexOnPage": 2,
+      "xref": 407,
+      "cardImage": "qa/extracted/cards/question-158-card.png",
+      "grid": {
+        "top": 341,
+        "middle": 560,
+        "bottom": 780,
+        "midX": 611
+      }
+    },
+    "text": "When driving behind a truck, as you approach an intersection the truck driver gives a right turn signal but drives along the left edge of the lane, what should you do?",
+    "options": [
+      {
+        "text": "Alert the truck of using the wrong indicator light signal",
+        "image": null
+      },
+      {
+        "text": "Wait after the truck",
+        "image": null
+      },
+      {
+        "text": "Notify the police about the truck driver",
+        "image": null
+      },
+      {
+        "text": "Overtake from the right side",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": "images/question-158.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8131,
+      "greenScores": [
+        0.0,
+        0.8131,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-159",
+    "number": 159,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 80,
+      "cardIndexOnPage": 1,
+      "xref": 410,
+      "cardImage": "qa/extracted/cards/question-159-card.png",
+      "grid": {
+        "top": 322,
+        "middle": 541,
+        "bottom": 756,
+        "midX": 600
+      }
+    },
+    "text": "If you see Traffic Light Signals turned yellow, what should you do?",
+    "options": [
+      {
+        "text": "Blow the horn and drive away.",
+        "image": null
+      },
+      {
+        "text": "Accelerate and pass",
+        "image": null
+      },
+      {
+        "text": "Press the brake to stop the car immediately.",
+        "image": null
+      },
+      {
+        "text": "Slowly step on the brake pedal to warn the car behind and stop.",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7934,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.7934
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-160",
+    "number": 160,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 80,
+      "cardIndexOnPage": 2,
+      "xref": 411,
+      "cardImage": "qa/extracted/cards/question-160-card.png",
+      "grid": {
+        "top": 327,
+        "middle": 546,
+        "bottom": 766,
+        "midX": 603
+      }
+    },
+    "text": "Should you drive if you have been diagnosed with brain cancer?",
+    "options": [
+      {
+        "text": "Only private vehicles.",
+        "image": null
+      },
+      {
+        "text": "Only public vehicles.",
+        "image": null
+      },
+      {
+        "text": "Should not due to risk of seizures.",
+        "image": null
+      },
+      {
+        "text": "Yes for all cases.",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8053,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8053,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-161",
+    "number": 161,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 81,
+      "cardIndexOnPage": 1,
+      "xref": 414,
+      "cardImage": "qa/extracted/cards/question-161-card.png",
+      "grid": {
+        "top": 330,
+        "middle": 549,
+        "bottom": 769,
+        "midX": 609
+      }
+    },
+    "text": "In which areas can parking be made?",
+    "options": [
+      {
+        "text": "Where there is Don't Stop sign",
+        "image": null
+      },
+      {
+        "text": "At a crossroads",
+        "image": null
+      },
+      {
+        "text": "Parking area",
+        "image": null
+      },
+      {
+        "text": "In a tunnel",
+        "image": null
+      }
+    ],
+    "correctIndex": 2,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8055,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.8055,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-162",
+    "number": 162,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 81,
+      "cardIndexOnPage": 2,
+      "xref": 415,
+      "cardImage": "qa/extracted/cards/question-162-card.png",
+      "grid": {
+        "top": 326,
+        "middle": 545,
+        "bottom": 765,
+        "midX": 602
+      }
+    },
+    "text": "When the driver sees this sign, what should the driver do?",
+    "options": [
+      {
+        "text": "Make a U-turn to the right",
+        "image": null
+      },
+      {
+        "text": "Make a U-turn to the left",
+        "image": null
+      },
+      {
+        "text": "Do not make left U-turn",
+        "image": null
+      },
+      {
+        "text": "Do not make right U-turn",
+        "image": null
+      }
+    ],
+    "correctIndex": 3,
+    "image": "images/question-162.png",
+    "confidence": {
+      "correctAnswerDetection": 0.8036,
+      "greenScores": [
+        0.0,
+        0.0,
+        0.0,
+        0.8036
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-163",
+    "number": 163,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 82,
+      "cardIndexOnPage": 1,
+      "xref": 418,
+      "cardImage": "qa/extracted/cards/question-163-card.png",
+      "grid": {
+        "top": 335,
+        "middle": 554,
+        "bottom": 771,
+        "midX": 599
+      }
+    },
+    "text": "What is the safety distance on the side of the car?",
+    "options": [
+      {
+        "text": "To give the driver room to avoid hazards without causing an accident",
+        "image": null
+      },
+      {
+        "text": "To give the driver more space to turn",
+        "image": null
+      },
+      {
+        "text": "To give the driver more space to overtake",
+        "image": null
+      },
+      {
+        "text": "None of above",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7998,
+      "greenScores": [
+        0.7998,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-164",
+    "number": 164,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 82,
+      "cardIndexOnPage": 2,
+      "xref": 419,
+      "cardImage": "qa/extracted/cards/question-164-card.png",
+      "grid": {
+        "top": 327,
+        "middle": 546,
+        "bottom": 766,
+        "midX": 602
+      }
+    },
+    "text": "What do you do when your car approaches an intersection?",
+    "options": [
+      {
+        "text": "Stop the car behind the line and slowly move the car forward to see more clearly",
+        "image": null
+      },
+      {
+        "text": "Stop the car only when you want to make a turn",
+        "image": null
+      },
+      {
+        "text": "Stop the car only if there are cars on the main road",
+        "image": null
+      },
+      {
+        "text": "Stop the car in front of the line at a spot you can see clearly",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.7916,
+      "greenScores": [
+        0.7916,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-165",
+    "number": 165,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 83,
+      "cardIndexOnPage": 1,
+      "xref": 422,
+      "cardImage": "qa/extracted/cards/question-165-card.png",
+      "grid": {
+        "top": 327,
+        "middle": 546,
+        "bottom": 766,
+        "midX": 602
+      }
+    },
+    "text": "What does it mean If the temperature gauge reads high up to 'H'?",
+    "options": [
+      {
+        "text": "The cooling system is very good.",
+        "image": null
+      },
+      {
+        "text": "There was a malfunction in the cooling system.",
+        "image": null
+      },
+      {
+        "text": "Cooling system is broken down.",
+        "image": null
+      },
+      {
+        "text": "This is at a normal level.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8021,
+      "greenScores": [
+        0.0,
+        0.8021,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-166",
+    "number": 166,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 83,
+      "cardIndexOnPage": 2,
+      "xref": 423,
+      "cardImage": "qa/extracted/cards/question-166-card.png",
+      "grid": {
+        "top": 335,
+        "middle": 554,
+        "bottom": 774,
+        "midX": 597
+      }
+    },
+    "text": "Which one is NOT the quality of a good driver?",
+    "options": [
+      {
+        "text": "Tolerance",
+        "image": null
+      },
+      {
+        "text": "Impatience",
+        "image": null
+      },
+      {
+        "text": "Responsibility",
+        "image": null
+      },
+      {
+        "text": "Forgiving others",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8095,
+      "greenScores": [
+        0.0,
+        0.8095,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-167",
+    "number": 167,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 84,
+      "cardIndexOnPage": 1,
+      "xref": 426,
+      "cardImage": "qa/extracted/cards/question-167-card.png",
+      "grid": {
+        "top": 324,
+        "middle": 543,
+        "bottom": 763,
+        "midX": 602
+      }
+    },
+    "text": "When the driver sees this road marking, what should the driver do?",
+    "options": [
+      {
+        "text": "Drive in the lane. Do not overtake. Do not pass or straddle the lines.",
+        "image": null
+      },
+      {
+        "text": "Increase caution. Do not turn left",
+        "image": null
+      },
+      {
+        "text": "Slow down. Turn right",
+        "image": null
+      },
+      {
+        "text": "Drive to the right. Turn left",
+        "image": null
+      }
+    ],
+    "correctIndex": 0,
+    "image": "images/question-167.png",
+    "confidence": {
+      "correctAnswerDetection": 0.7975,
+      "greenScores": [
+        0.7975,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  },
+  {
+    "id": "question-168",
+    "number": 168,
+    "source": {
+      "pdf": "ENG.pdf",
+      "page": 84,
+      "cardIndexOnPage": 2,
+      "xref": 427,
+      "cardImage": "qa/extracted/cards/question-168-card.png",
+      "grid": {
+        "top": 330,
+        "middle": 549,
+        "bottom": 769,
+        "midX": 600
+      }
+    },
+    "text": "What must be done when the driver wants to make a U-turn?",
+    "options": [
+      {
+        "text": "Drive in any lane",
+        "image": null
+      },
+      {
+        "text": "Enter the right lane and U- turn when safe.",
+        "image": null
+      },
+      {
+        "text": "U-turn at the critical area",
+        "image": null
+      },
+      {
+        "text": "U-turn at a diagonal yellow lines.",
+        "image": null
+      }
+    ],
+    "correctIndex": 1,
+    "image": null,
+    "confidence": {
+      "correctAnswerDetection": 0.8005,
+      "greenScores": [
+        0.0,
+        0.8005,
+        0.0,
+        0.0
+      ]
+    },
+    "review": {
+      "needsManualCheck": false,
+      "notes": []
+    }
+  }
+]
